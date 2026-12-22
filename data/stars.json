@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 00:49 UTC",
+  "last_updated": "2026-12-22 23:19 UTC",
   "repos": {
     "waoowaooAI/waoowaoo": {
       "metadata": {
@@ -190,7 +190,7 @@
         "repo_id": 931352845,
         "owner": "linshenkx",
         "description": "An AI prompt optimizer for writing better prompts and getting better AI results.",
-        "stars": 43961,
+        "stars": 43989,
         "language": "TypeScript",
         "url": "https://github.com/linshenkx/prompt-optimizer",
         "homepage": "https://prompt.always200.com",
@@ -207,8 +207,8 @@
           "prompt-tuning"
         ],
         "created_at": "2025-02-12T06:06:49Z",
-        "pushed_at": "2026-12-21T15:46:04Z",
-        "updated_at": "2026-12-21T23:32:38Z",
+        "pushed_at": "2026-12-22T09:48:07Z",
+        "updated_at": "2026-12-22T21:58:08Z",
         "starred_at": "2026-03-11T11:52:27Z"
       },
       "summary": {
@@ -267,7 +267,7 @@
         "repo_id": 1031912724,
         "owner": "farion1231",
         "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-        "stars": 162984,
+        "stars": 163233,
         "language": "Rust",
         "url": "https://github.com/farion1231/cc-switch",
         "homepage": "https://ccswitch.io",
@@ -293,8 +293,8 @@
           "wsl-support"
         ],
         "created_at": "2025-08-04T14:16:16Z",
-        "pushed_at": "2026-12-21T15:05:45Z",
-        "updated_at": "2026-12-22T00:43:06Z",
+        "pushed_at": "2026-12-22T14:12:17Z",
+        "updated_at": "2026-12-22T23:17:20Z",
         "starred_at": "2026-01-07T23:44:53Z"
       },
       "summary": {
@@ -1146,7 +1146,7 @@
         "repo_id": 667731914,
         "owner": "fishjar",
         "description": "A simple, open source bilingual translation extension & Greasemonkey script (一个简约、开源的 双语对照翻译扩展 & 油猴脚本)",
-        "stars": 13854,
+        "stars": 13859,
         "language": "JavaScript",
         "url": "https://github.com/fishjar/kiss-translator",
         "homepage": "https://kiss-translator.rayjar.com/",
@@ -1160,8 +1160,8 @@
           "userscripts"
         ],
         "created_at": "2023-07-18T07:20:49Z",
-        "pushed_at": "2026-12-19T17:53:02Z",
-        "updated_at": "2026-12-21T21:07:27Z",
+        "pushed_at": "2026-12-22T16:45:58Z",
+        "updated_at": "2026-12-22T18:04:22Z",
         "starred_at": "2026-12-09T04:44:21Z"
       },
       "summary": {
@@ -1606,7 +1606,7 @@
         "repo_id": 1062356571,
         "owner": "tw93",
         "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
-        "stars": 78743,
+        "stars": 78816,
         "language": "Shell",
         "url": "https://github.com/tw93/Mole",
         "homepage": "https://mole.fit",
@@ -1633,8 +1633,8 @@
           "windows"
         ],
         "created_at": "2025-09-23T06:38:40Z",
-        "pushed_at": "2026-12-22T00:16:03Z",
-        "updated_at": "2026-12-22T00:42:31Z",
+        "pushed_at": "2026-12-22T09:02:03Z",
+        "updated_at": "2026-12-22T23:07:48Z",
         "starred_at": "2026-03-02T23:25:51Z"
       },
       "summary": {
@@ -1661,7 +1661,7 @@
         "repo_id": 1061953414,
         "owner": "anthropics",
         "description": "Public repository for Agent Skills",
-        "stars": 210586,
+        "stars": 210915,
         "language": "Python",
         "url": "https://github.com/anthropics/skills",
         "homepage": "",
@@ -1669,8 +1669,8 @@
           "agent-skills"
         ],
         "created_at": "2025-09-22T15:53:31Z",
-        "pushed_at": "2026-12-17T21:38:31Z",
-        "updated_at": "2026-12-22T00:45:32Z",
+        "pushed_at": "2026-12-22T19:50:01Z",
+        "updated_at": "2026-12-22T23:16:31Z",
         "starred_at": "2026-01-15T23:44:36Z"
       },
       "summary": {
@@ -3161,7 +3161,7 @@
         "repo_id": 1033778670,
         "owner": "iOfficeAI",
         "description": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you like it!",
-        "stars": 34964,
+        "stars": 34981,
         "language": "TypeScript",
         "url": "https://github.com/iOfficeAI/AionUi",
         "homepage": "https://www.aionui.com",
@@ -3189,7 +3189,7 @@
         ],
         "created_at": "2025-08-07T10:29:51Z",
         "pushed_at": "2026-11-05T05:31:20Z",
-        "updated_at": "2026-12-22T00:33:10Z",
+        "updated_at": "2026-12-22T22:20:35Z",
         "starred_at": "2025-10-17T15:00:17Z"
       },
       "summary": {
@@ -3557,7 +3557,7 @@
         "repo_id": 191097072,
         "owner": "wzdnzd",
         "description": "One-stop Proxies Crawling and Aggregation Platform",
-        "stars": 8016,
+        "stars": 8062,
         "language": "Python",
         "url": "https://github.com/wzdnzd/aggregator",
         "homepage": "https://github.com/wzdnzd/aggregator",
@@ -3566,7 +3566,7 @@
         ],
         "created_at": "2019-06-10T04:34:24Z",
         "pushed_at": "2026-12-09T00:55:53Z",
-        "updated_at": "2026-12-22T00:40:37Z",
+        "updated_at": "2026-12-22T22:47:20Z",
         "starred_at": "2024-09-25T08:39:34Z"
       },
       "summary": {
@@ -3677,7 +3677,7 @@
         "repo_id": 974186260,
         "owner": "sansan0",
         "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。",
-        "stars": 64607,
+        "stars": 64659,
         "language": "TypeScript",
         "url": "https://github.com/sansan0/TrendRadar",
         "homepage": "https://sansan0.github.io/TrendRadar/",
@@ -3705,7 +3705,7 @@
         ],
         "created_at": "2025-04-28T11:42:16Z",
         "pushed_at": "2026-12-18T14:04:57Z",
-        "updated_at": "2026-12-21T22:53:45Z",
+        "updated_at": "2026-12-22T22:58:56Z",
         "starred_at": "2025-07-06T03:12:34Z"
       },
       "summary": {
@@ -3835,7 +3835,7 @@
         "repo_id": 678900558,
         "owner": "dreamhunter2333",
         "description": "Self-host temporary email on your own domain with Cloudflare Workers. Send and receive mail with attachments and use SMTP, IMAP, or Telegram. | 基于 Cloudflare Workers 自建域名临时邮箱，支持收发邮件、附件、SMTP、IMAP 和 Telegram。",
-        "stars": 12277,
+        "stars": 12283,
         "language": "TypeScript",
         "url": "https://github.com/dreamhunter2333/cloudflare_temp_email",
         "homepage": "https://mail.awsl.uk",
@@ -3850,8 +3850,8 @@
           "temporary-email"
         ],
         "created_at": "2023-08-15T16:35:52Z",
-        "pushed_at": "2026-12-21T16:35:54Z",
-        "updated_at": "2026-12-21T21:17:44Z",
+        "pushed_at": "2026-12-22T17:43:21Z",
+        "updated_at": "2026-12-22T16:50:27Z",
         "starred_at": "2024-10-13T17:38:18Z"
       },
       "summary": {
@@ -3978,14 +3978,14 @@
         "repo_id": 1002344408,
         "owner": "xiao-zaiyi",
         "description": "浸入式学语言助手 (Immersive Language Learning Assistant)",
-        "stars": 2918,
+        "stars": 2919,
         "language": "TypeScript",
         "url": "https://github.com/xiao-zaiyi/illa-helper",
         "homepage": "",
         "topics": [],
         "created_at": "2025-06-15T09:08:41Z",
         "pushed_at": "2026-07-02T09:03:20Z",
-        "updated_at": "2026-12-21T05:16:38Z",
+        "updated_at": "2026-12-22T14:40:16Z",
         "starred_at": "2025-06-16T03:09:00Z"
       },
       "summary": {
@@ -5064,14 +5064,14 @@
         "repo_id": 152870372,
         "owner": "ruanyf",
         "description": "科技爱好者周刊，每周五发布",
-        "stars": 110814,
+        "stars": 110928,
         "language": "N/A",
         "url": "https://github.com/ruanyf/weekly",
         "homepage": "",
         "topics": [],
         "created_at": "2018-10-13T12:36:07Z",
         "pushed_at": "2026-12-21T09:29:08Z",
-        "updated_at": "2026-12-22T00:40:13Z",
+        "updated_at": "2026-12-22T22:58:22Z",
         "starred_at": "2024-11-03T17:12:24Z"
       },
       "summary": {
@@ -5098,14 +5098,14 @@
         "repo_id": 909377883,
         "owner": "chengazhen",
         "description": "auto sign cursor",
-        "stars": 9674,
+        "stars": 9673,
         "language": "Python",
         "url": "https://github.com/chengazhen/cursor-auto-free",
         "homepage": "https://cursor-auto-free-doc.vercel.app",
         "topics": [],
         "created_at": "2024-12-28T14:22:25Z",
         "pushed_at": "2026-10-26T10:07:19Z",
-        "updated_at": "2026-12-21T12:05:04Z",
+        "updated_at": "2026-12-22T07:51:49Z",
         "starred_at": "2025-01-06T13:35:50Z"
       },
       "summary": {
@@ -5166,14 +5166,14 @@
         "repo_id": 231865705,
         "owner": "TapXWorld",
         "description": "所有小初高、大学PDF教材。",
-        "stars": 86076,
+        "stars": 86092,
         "language": "N/A",
         "url": "https://github.com/TapXWorld/ChinaTextbook",
         "homepage": "",
         "topics": [],
         "created_at": "2020-01-05T04:11:06Z",
         "pushed_at": "2026-10-26T07:05:48Z",
-        "updated_at": "2026-12-21T21:29:50Z",
+        "updated_at": "2026-12-22T18:32:41Z",
         "starred_at": "2026-04-12T15:37:49Z"
       },
       "summary": {
@@ -5248,7 +5248,7 @@
         "repo_id": 855528273,
         "owner": "voideditor",
         "description": "",
-        "stars": 28676,
+        "stars": 28680,
         "language": "JavaScript",
         "url": "https://github.com/voideditor/void",
         "homepage": "https://voideditor.com",
@@ -5267,8 +5267,8 @@
           "vscode-extension"
         ],
         "created_at": "2024-09-11T02:37:00Z",
-        "pushed_at": "2026-12-22T00:46:05Z",
-        "updated_at": "2026-12-21T19:04:32Z",
+        "pushed_at": "2026-12-22T20:10:07Z",
+        "updated_at": "2026-12-22T11:35:17Z",
         "starred_at": "2024-09-18T12:19:42Z"
       },
       "summary": {
@@ -5435,7 +5435,7 @@
         "repo_id": 32484381,
         "owner": "ripienaar",
         "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
-        "stars": 146255,
+        "stars": 146332,
         "language": "HTML",
         "url": "https://github.com/ripienaar/free-for-dev",
         "homepage": "https://free-for.dev/",
@@ -5444,8 +5444,8 @@
           "free-for-developers"
         ],
         "created_at": "2015-03-18T21:06:26Z",
-        "pushed_at": "2026-12-21T20:07:27Z",
-        "updated_at": "2026-12-22T00:39:18Z",
+        "pushed_at": "2026-12-22T09:26:48Z",
+        "updated_at": "2026-12-22T23:01:01Z",
         "starred_at": "2024-10-20T14:56:39Z"
       },
       "summary": {
@@ -5758,7 +5758,7 @@
         "repo_id": 943398999,
         "owner": "x1xhlol",
         "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
-        "stars": 145258,
+        "stars": 145265,
         "language": "N/A",
         "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
         "homepage": "",
@@ -5786,7 +5786,7 @@
         ],
         "created_at": "2025-03-05T16:38:29Z",
         "pushed_at": "2026-10-12T15:19:01Z",
-        "updated_at": "2026-12-21T23:21:11Z",
+        "updated_at": "2026-12-22T23:07:05Z",
         "starred_at": "2025-06-16T15:12:43Z"
       },
       "summary": {
@@ -6083,7 +6083,7 @@
         "repo_id": 474839179,
         "owner": "hiroi-sora",
         "description": "OCR software, free and offline. 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。内置多国语言库。",
-        "stars": 49632,
+        "stars": 49656,
         "language": "Python",
         "url": "https://github.com/hiroi-sora/Umi-OCR",
         "homepage": "",
@@ -6098,7 +6098,7 @@
         ],
         "created_at": "2022-03-28T04:01:46Z",
         "pushed_at": "2025-11-20T14:58:13Z",
-        "updated_at": "2026-12-22T00:38:00Z",
+        "updated_at": "2026-12-22T23:02:02Z",
         "starred_at": "2024-10-14T07:54:59Z"
       },
       "summary": {
@@ -8380,7 +8380,7 @@
         "repo_id": 848178478,
         "owner": "kingparks",
         "description": "cursor IDE enjoy VIP",
-        "stars": 4735,
+        "stars": 4736,
         "language": "Go",
         "url": "https://github.com/kingparks/cursor-vip",
         "homepage": "https://cursor.jeter.eu.org",
@@ -8390,7 +8390,7 @@
         ],
         "created_at": "2024-08-27T09:27:39Z",
         "pushed_at": "2026-03-11T06:26:13Z",
-        "updated_at": "2026-12-21T12:05:08Z",
+        "updated_at": "2026-12-22T07:39:56Z",
         "starred_at": "2024-09-12T18:44:36Z"
       },
       "summary": {
@@ -9664,7 +9664,7 @@
         "repo_id": 721767116,
         "owner": "clash-verge-rev",
         "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-        "stars": 166514,
+        "stars": 166766,
         "language": "Rust",
         "url": "https://github.com/clash-verge-rev/clash-verge-rev",
         "homepage": "https://www.clashverge.dev",
@@ -9679,8 +9679,8 @@
           "windows"
         ],
         "created_at": "2023-11-21T18:24:03Z",
-        "pushed_at": "2026-12-22T00:27:53Z",
-        "updated_at": "2026-12-22T00:44:36Z",
+        "pushed_at": "2026-12-22T16:49:04Z",
+        "updated_at": "2026-12-22T21:35:54Z",
         "starred_at": "2024-07-10T07:50:44Z"
       },
       "summary": {
@@ -9968,7 +9968,7 @@
         "repo_id": 701547123,
         "owner": "open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 161678,
+        "stars": 161764,
         "language": "Svelte",
         "url": "https://github.com/open-webui/open-webui",
         "homepage": "https://openwebui.com",
@@ -9990,8 +9990,8 @@
           "webui"
         ],
         "created_at": "2023-10-06T22:08:27Z",
-        "pushed_at": "2026-12-21T19:00:52Z",
-        "updated_at": "2026-12-22T00:32:23Z",
+        "pushed_at": "2026-12-22T22:48:51Z",
+        "updated_at": "2026-12-22T23:01:08Z",
         "starred_at": "2024-08-12T05:54:01Z"
       },
       "summary": {
@@ -10098,7 +10098,7 @@
         "repo_id": 626805178,
         "owner": "langgenius",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 163482,
+        "stars": 163553,
         "language": "Python",
         "url": "https://github.com/langgenius/dify",
         "homepage": "https://dify.ai",
@@ -10124,8 +10124,8 @@
           "workflow"
         ],
         "created_at": "2023-04-12T07:40:24Z",
-        "pushed_at": "2026-12-22T00:45:34Z",
-        "updated_at": "2026-12-22T00:41:31Z",
+        "pushed_at": "2026-12-22T19:56:40Z",
+        "updated_at": "2026-12-22T21:50:37Z",
         "starred_at": "2024-08-16T23:15:27Z"
       },
       "summary": {
@@ -11150,14 +11150,14 @@
         "repo_id": 717297418,
         "owner": "linexjlin",
         "description": "leaked prompts of GPTs",
-        "stars": 32000,
+        "stars": 31999,
         "language": "N/A",
         "url": "https://github.com/linexjlin/GPTs",
         "homepage": "",
         "topics": [],
         "created_at": "2023-11-11T03:24:16Z",
         "pushed_at": "2024-09-27T03:31:47Z",
-        "updated_at": "2026-12-21T20:27:06Z",
+        "updated_at": "2026-12-22T20:14:10Z",
         "starred_at": "2023-12-11T08:43:04Z"
       },
       "summary": {
@@ -12649,7 +12649,7 @@
         "repo_id": 552661142,
         "owner": "langchain-ai",
         "description": "The agent engineering platform.",
-        "stars": 151042,
+        "stars": 151110,
         "language": "Python",
         "url": "https://github.com/langchain-ai/langchain",
         "homepage": "https://docs.langchain.com/langchain/",
@@ -12676,8 +12676,8 @@
           "typescript"
         ],
         "created_at": "2022-10-17T02:58:36Z",
-        "pushed_at": "2026-12-21T21:56:41Z",
-        "updated_at": "2026-12-22T00:44:48Z",
+        "pushed_at": "2026-12-22T18:24:56Z",
+        "updated_at": "2026-12-22T23:13:09Z",
         "starred_at": "2024-01-10T13:24:25Z"
       },
       "summary": {
@@ -12866,7 +12866,7 @@
         "repo_id": 612344730,
         "owner": "ChatGPTNextWeb",
         "description": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.",
-        "stars": 88986,
+        "stars": 88980,
         "language": "TypeScript",
         "url": "https://github.com/ChatGPTNextWeb/NextChat",
         "homepage": "https://nextchat.club",
@@ -12892,7 +12892,7 @@
         ],
         "created_at": "2023-03-10T18:27:54Z",
         "pushed_at": "2026-10-20T10:19:31Z",
-        "updated_at": "2026-12-22T00:38:05Z",
+        "updated_at": "2026-12-22T21:16:14Z",
         "starred_at": "2024-11-05T14:30:04Z"
       },
       "summary": {
@@ -30483,14 +30483,34 @@
         "repo_id": 1170291083,
         "owner": "xingkongliang",
         "description": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-        "stars": 8194,
+        "stars": 8211,
         "language": "Rust",
         "url": "https://github.com/xingkongliang/skills-manager",
         "homepage": "https://skillsmanager.dev",
-        "topics": [],
+        "topics": [
+          "agent-skills",
+          "agent-skills-manager",
+          "ai-agents",
+          "ai-coding",
+          "claude-code",
+          "claude-code-skills",
+          "claude-skills",
+          "cli",
+          "codex",
+          "cursor",
+          "desktop-app",
+          "developer-tools",
+          "gemini-cli",
+          "github-copilot",
+          "opencode",
+          "rust",
+          "skills-management",
+          "skills-manager",
+          "tauri"
+        ],
         "created_at": "2026-03-02T00:38:18Z",
-        "pushed_at": "2026-12-20T01:47:58Z",
-        "updated_at": "2026-12-21T18:56:15Z",
+        "pushed_at": "2026-12-22T22:59:14Z",
+        "updated_at": "2026-12-22T22:58:37Z",
         "starred_at": "2026-10-08T04:46:52Z"
       },
       "summary": {
@@ -31123,7 +31143,7 @@
         "repo_id": 1073224795,
         "owner": "obra",
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 341844,
+        "stars": 342347,
         "language": "Shell",
         "url": "https://github.com/obra/superpowers",
         "homepage": "",
@@ -31139,7 +31159,7 @@
         ],
         "created_at": "2025-10-09T19:45:18Z",
         "pushed_at": "2026-12-18T17:52:18Z",
-        "updated_at": "2026-12-22T00:47:01Z",
+        "updated_at": "2026-12-22T22:57:02Z",
         "starred_at": "2026-01-19T12:20:18Z"
       },
       "summary": {
@@ -31345,14 +31365,14 @@
         "repo_id": 1178737655,
         "owner": "THU-MAIC",
         "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
-        "stars": 48491,
+        "stars": 48739,
         "language": "TypeScript",
         "url": "https://github.com/THU-MAIC/OpenMAIC",
         "homepage": "",
         "topics": [],
         "created_at": "2026-03-11T10:13:16Z",
-        "pushed_at": "2026-12-21T23:30:48Z",
-        "updated_at": "2026-12-22T00:42:42Z",
+        "pushed_at": "2026-12-22T21:31:56Z",
+        "updated_at": "2026-12-22T23:03:33Z",
         "starred_at": "2026-03-28T08:28:53Z"
       },
       "summary": {
@@ -31447,14 +31467,14 @@
         "repo_id": 1191723123,
         "owner": "ryfineZ",
         "description": "A lightweight Python tool to clean AI refusal responses from Codex CLI session files",
-        "stars": 3138,
+        "stars": 3142,
         "language": "Python",
         "url": "https://github.com/ryfineZ/codex-session-patcher",
         "homepage": "",
         "topics": [],
         "created_at": "2026-03-25T14:22:53Z",
         "pushed_at": "2026-10-05T04:42:03Z",
-        "updated_at": "2026-12-21T23:12:31Z",
+        "updated_at": "2026-12-22T14:31:19Z",
         "starred_at": "2026-03-26T01:06:55Z"
       },
       "summary": {
@@ -31517,7 +31537,7 @@
         "repo_id": 727109010,
         "owner": "dreammis",
         "description": "自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili",
-        "stars": 17689,
+        "stars": 17714,
         "language": "Python",
         "url": "https://github.com/dreammis/social-auto-upload",
         "homepage": "https://sap-doc.nasdaddy.com/",
@@ -31531,7 +31551,7 @@
         ],
         "created_at": "2023-12-04T07:49:16Z",
         "pushed_at": "2026-11-27T03:07:43Z",
-        "updated_at": "2026-12-21T19:47:40Z",
+        "updated_at": "2026-12-22T22:56:35Z",
         "starred_at": "2026-03-25T06:16:00Z"
       },
       "summary": {
@@ -31569,7 +31589,7 @@
         ],
         "created_at": "2020-05-21T09:43:59Z",
         "pushed_at": "2026-11-28T03:27:53Z",
-        "updated_at": "2026-12-21T07:37:31Z",
+        "updated_at": "2026-12-22T16:50:09Z",
         "starred_at": "2026-03-22T16:48:05Z"
       },
       "summary": {
@@ -31632,7 +31652,7 @@
         "repo_id": 497648805,
         "owner": "limbopro",
         "description": "毒奶博主日常自用机场推荐—— 150GB / 14元/月起，VLESS、AnyTLS 协议。Google、油管、Ins、X、电报日常流畅使用；ChatGPT 等 AI 工具尽力支持；Netflix 等主流媒体视节点情况支持区域解锁（会员需自备）。✅🍑🤩(强烈)建议月付，随用随续，用着不烧心。💡🤔🙋遇到问题[72小时内]建议先查看机场公告，尝试联系机场客服或提交工单排查；客观描述(遇到的问题)，保持友善，冷静，理智； 🌈🌝🐳🏳️‍🌈  P.S. 未来形势多变，不保证永远稳定，月付yyds。📧 随时与博主联系，见页面联系方式部分。Ad 🔗 🈲🙅❌",
-        "stars": 1028,
+        "stars": 1036,
         "language": "N/A",
         "url": "https://github.com/limbopro/JichangTuijian",
         "homepage": "https://limbopro.com/865.html",
@@ -31659,7 +31679,7 @@
         ],
         "created_at": "2022-05-29T16:40:48Z",
         "pushed_at": "2026-12-21T06:30:59Z",
-        "updated_at": "2026-12-21T23:35:05Z",
+        "updated_at": "2026-12-22T17:26:25Z",
         "starred_at": "2026-03-21T14:02:50Z"
       },
       "summary": {
@@ -31686,7 +31706,7 @@
         "repo_id": 1163953904,
         "owner": "llt22",
         "description": "Local-first multi-AI group chat desktop app — pull gpt, Claude, Gemini, DeepSeek into one conversation. Tauri 2 + React 19.",
-        "stars": 368,
+        "stars": 367,
         "language": "TypeScript",
         "url": "https://github.com/llt22/talkio",
         "homepage": "",
@@ -31703,7 +31723,7 @@
         ],
         "created_at": "2026-02-22T12:16:46Z",
         "pushed_at": "2026-11-01T06:58:43Z",
-        "updated_at": "2026-12-21T09:09:40Z",
+        "updated_at": "2026-12-22T03:56:53Z",
         "starred_at": "2026-03-21T02:53:38Z"
       },
       "summary": {
@@ -31770,14 +31790,14 @@
         "repo_id": 1166516871,
         "owner": "ZeroPointSix",
         "description": " Outlookmail Plus: Designed Specifically for Registration  |  Outlookmail Plus：专为注册而生  |  ",
-        "stars": 2096,
+        "stars": 2099,
         "language": "Python",
         "url": "https://github.com/ZeroPointSix/outlookEmailPlus",
         "homepage": "",
         "topics": [],
         "created_at": "2026-02-25T10:01:17Z",
         "pushed_at": "2026-08-24T13:11:04Z",
-        "updated_at": "2026-12-21T11:20:15Z",
+        "updated_at": "2026-12-22T08:44:38Z",
         "starred_at": "2026-03-20T01:22:37Z"
       },
       "summary": {
@@ -31804,14 +31824,14 @@
         "repo_id": 1188690956,
         "owner": "zc-zhangchen",
         "description": "",
-        "stars": 3633,
+        "stars": 3632,
         "language": "Python",
         "url": "https://github.com/zc-zhangchen/any-auto-register",
         "homepage": "",
         "topics": [],
         "created_at": "2026-03-22T13:00:59Z",
         "pushed_at": "2026-11-26T09:38:38Z",
-        "updated_at": "2026-12-21T22:05:02Z",
+        "updated_at": "2026-12-22T09:18:16Z",
         "starred_at": "2026-03-28T07:34:40Z"
       },
       "summary": {
@@ -31908,7 +31928,7 @@
         "repo_id": 1158953185,
         "owner": "liangdabiao",
         "description": "一句话：试错成本越来越高，提示词的重要性从来没有像今天这样大。Seedance 2.0 Storyboard Generator 开源剧情剧本Skill工具，帮佬友一键写好剧本 - 将小说/故事转化为多集视频。 为什么做这个？ 因为 seedance2 已经改变了一切，需要新的剧本剧情制作工具，更好的利用新AI的能力和更方便的制作短剧",
-        "stars": 3110,
+        "stars": 3118,
         "language": "N/A",
         "url": "https://github.com/liangdabiao/Seedance2-Storyboard-Generator",
         "homepage": "https://seedances.liangdabiao.com/",
@@ -31919,7 +31939,7 @@
         ],
         "created_at": "2026-02-16T05:56:20Z",
         "pushed_at": "2026-12-18T01:15:00Z",
-        "updated_at": "2026-12-21T20:20:06Z",
+        "updated_at": "2026-12-22T15:47:33Z",
         "starred_at": "2026-03-17T14:33:03Z"
       },
       "summary": {
@@ -32026,7 +32046,7 @@
         "repo_id": 1164005541,
         "owner": "foryourhealth111-pixel",
         "description": "Intelligent Skill routing and workflow orchestration for AI agents — +21.12 pp reward, −29.6% tokens on SkillsBench with DeepSeekV4Flash-VE.",
-        "stars": 3884,
+        "stars": 3885,
         "language": "Python",
         "url": "https://github.com/foryourhealth111-pixel/Vibe-Skills",
         "homepage": "",
@@ -32053,8 +32073,8 @@
           "workflow-automation"
         ],
         "created_at": "2026-02-22T13:51:44Z",
-        "pushed_at": "2026-12-21T06:45:12Z",
-        "updated_at": "2026-12-21T17:33:23Z",
+        "pushed_at": "2026-12-22T01:08:20Z",
+        "updated_at": "2026-12-22T08:40:31Z",
         "starred_at": "2026-03-22T17:56:34Z"
       },
       "summary": {
@@ -32105,7 +32125,7 @@
         ],
         "created_at": "2026-03-18T13:26:05Z",
         "pushed_at": "2026-12-19T11:45:12Z",
-        "updated_at": "2026-12-21T12:45:26Z",
+        "updated_at": "2026-12-22T14:45:59Z",
         "starred_at": "2026-03-19T00:21:11Z"
       },
       "summary": {
@@ -32259,7 +32279,7 @@
         "repo_id": 1179264259,
         "owner": "garrytan",
         "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-        "stars": 145286,
+        "stars": 145435,
         "language": "TypeScript",
         "url": "https://github.com/garrytan/gstack",
         "homepage": "",
@@ -32271,8 +32291,8 @@
           "codex"
         ],
         "created_at": "2026-03-11T21:22:45Z",
-        "pushed_at": "2026-12-22T00:09:01Z",
-        "updated_at": "2026-12-22T00:29:08Z",
+        "pushed_at": "2026-12-22T23:16:57Z",
+        "updated_at": "2026-12-22T23:17:05Z",
         "starred_at": "2026-03-15T10:36:48Z"
       },
       "summary": {
@@ -32617,14 +32637,14 @@
         "repo_id": 1176011916,
         "owner": "HKUDS",
         "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-        "stars": 75189,
+        "stars": 75354,
         "language": "Python",
         "url": "https://github.com/HKUDS/CLI-Anything",
         "homepage": "https://clianything.cc/",
         "topics": [],
         "created_at": "2026-03-08T13:52:57Z",
         "pushed_at": "2026-11-20T10:05:15Z",
-        "updated_at": "2026-12-22T00:40:19Z",
+        "updated_at": "2026-12-22T23:08:10Z",
         "starred_at": "2026-03-11T07:47:13Z"
       },
       "summary": {
@@ -32753,7 +32773,7 @@
         "repo_id": 1163421451,
         "owner": "vmoranv",
         "description": "A search-first, profile-aware reverse-engineering workspace for AI agents — 735 tools across 36 domains in one MCP server.",
-        "stars": 2181,
+        "stars": 2182,
         "language": "TypeScript",
         "url": "https://github.com/vmoranv/jshookmcp",
         "homepage": "https://vmoranv.github.io/jshookmcp/",
@@ -32780,8 +32800,8 @@
           "web-security"
         ],
         "created_at": "2026-02-21T15:58:16Z",
-        "pushed_at": "2026-12-21T02:28:10Z",
-        "updated_at": "2026-12-21T09:17:48Z",
+        "pushed_at": "2026-12-22T11:02:33Z",
+        "updated_at": "2026-12-22T16:47:56Z",
         "starred_at": "2026-03-07T14:43:57Z"
       },
       "summary": {
@@ -32808,14 +32828,14 @@
         "repo_id": 1174319423,
         "owner": "caiwuu",
         "description": "把网页AI转api，如claude2api",
-        "stars": 657,
+        "stars": 656,
         "language": "Python",
         "url": "https://github.com/caiwuu/web2api",
         "homepage": "",
         "topics": [],
         "created_at": "2026-03-06T10:00:35Z",
         "pushed_at": "2026-05-16T16:21:35Z",
-        "updated_at": "2026-12-19T17:07:44Z",
+        "updated_at": "2026-12-22T08:39:26Z",
         "starred_at": "2026-03-07T03:54:37Z"
       },
       "summary": {
@@ -32955,7 +32975,7 @@
         ],
         "created_at": "2025-11-27T11:44:07Z",
         "pushed_at": "2026-12-08T02:13:02Z",
-        "updated_at": "2026-12-19T09:05:22Z",
+        "updated_at": "2026-12-22T13:17:37Z",
         "starred_at": "2026-03-03T00:19:53Z"
       },
       "summary": {
@@ -33127,7 +33147,7 @@
         "topics": [],
         "created_at": "2026-03-01T07:54:06Z",
         "pushed_at": "2026-07-24T07:04:07Z",
-        "updated_at": "2026-12-21T10:25:16Z",
+        "updated_at": "2026-12-22T12:27:04Z",
         "starred_at": "2026-03-02T03:03:13Z"
       },
       "summary": {
@@ -33154,7 +33174,7 @@
         "repo_id": 377163326,
         "owner": "Devolutions",
         "description": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers",
-        "stars": 27919,
+        "stars": 27929,
         "language": "C#",
         "url": "https://github.com/Devolutions/UniGetUI",
         "homepage": "https://devolutions.net/unigetui/",
@@ -33173,8 +33193,8 @@
           "winget"
         ],
         "created_at": "2021-06-15T12:57:58Z",
-        "pushed_at": "2026-12-21T23:52:57Z",
-        "updated_at": "2026-12-21T21:40:33Z",
+        "pushed_at": "2026-12-22T11:46:26Z",
+        "updated_at": "2026-12-22T20:56:54Z",
         "starred_at": "2026-03-02T00:30:46Z"
       },
       "summary": {
@@ -33239,7 +33259,7 @@
         "repo_id": 1158449837,
         "owner": "golutra",
         "description": "Multi-agent AI orchestration platform for automation, workflows, and developer tools. Golutra transforms Codex, Claude Code, and OpenClaw into a unified agent system with parallel execution, task orchestration, long-running workflows, and AI productivity workspace.",
-        "stars": 3891,
+        "stars": 3890,
         "language": "Rust",
         "url": "https://github.com/golutra/golutra",
         "homepage": "https://www.golutra.com",
@@ -33267,7 +33287,7 @@
         ],
         "created_at": "2026-02-15T11:49:39Z",
         "pushed_at": "2026-12-20T15:31:57Z",
-        "updated_at": "2026-12-21T08:20:46Z",
+        "updated_at": "2026-12-22T10:42:43Z",
         "starred_at": "2026-03-01T14:24:08Z"
       },
       "summary": {
@@ -33300,7 +33320,7 @@
         "homepage": "https://stars.iblogc.com",
         "topics": [],
         "created_at": "2026-02-24T19:41:47Z",
-        "pushed_at": "2026-12-22T00:38:33Z",
+        "pushed_at": "2026-12-22T23:09:15Z",
         "updated_at": "2026-12-11T09:00:38Z",
         "starred_at": "2026-03-01T03:39:50Z"
       },
@@ -33411,7 +33431,7 @@
         "topics": [],
         "created_at": "2025-02-20T06:07:40Z",
         "pushed_at": "2026-10-18T16:39:03Z",
-        "updated_at": "2026-12-21T01:40:13Z",
+        "updated_at": "2026-12-22T16:25:02Z",
         "starred_at": "2026-03-02T18:21:55Z"
       },
       "summary": {
@@ -33438,14 +33458,14 @@
         "repo_id": 1108962103,
         "owner": "ZToolsCenter",
         "description": "An open-source implementation of uTools, a high-performance, scalable application launcher and plugin platform | Supports macOS and Windows, 一个高性能、可扩展的应用启动器和插件平台  uTools 的开源实现 | 支持 macOS 和 Windows",
-        "stars": 4269,
+        "stars": 4271,
         "language": "TypeScript",
         "url": "https://github.com/ZToolsCenter/ZTools",
         "homepage": "",
         "topics": [],
         "created_at": "2025-12-03T06:39:28Z",
         "pushed_at": "2026-12-14T04:48:05Z",
-        "updated_at": "2026-12-21T13:58:00Z",
+        "updated_at": "2026-12-22T15:53:28Z",
         "starred_at": "2026-02-22T13:50:45Z"
       },
       "summary": {
@@ -33506,14 +33526,14 @@
         "repo_id": 1106973132,
         "owner": "kaima2022",
         "description": "AI图像生成网页交互平台 - 基于Streamlit构建的Web应用，提供简洁的用户界面和实用的图像生成功能",
-        "stars": 165,
+        "stars": 164,
         "language": "Python",
         "url": "https://github.com/kaima2022/ShowImageWeb",
         "homepage": "",
         "topics": [],
         "created_at": "2025-11-30T10:35:32Z",
         "pushed_at": "2025-12-25T04:16:23Z",
-        "updated_at": "2026-12-13T19:16:28Z",
+        "updated_at": "2026-12-22T06:20:55Z",
         "starred_at": "2026-02-13T01:50:21Z"
       },
       "summary": {
@@ -33685,7 +33705,7 @@
         "topics": [],
         "created_at": "2026-02-09T17:01:11Z",
         "pushed_at": "2026-12-02T09:33:43Z",
-        "updated_at": "2026-12-21T19:36:04Z",
+        "updated_at": "2026-12-22T08:41:04Z",
         "starred_at": "2026-02-10T03:28:16Z"
       },
       "summary": {
@@ -33714,7 +33734,7 @@
         "repo_id": 742820425,
         "owner": "wuzf",
         "description": "Self-hosted 2FA authenticator on Cloudflare Workers. One-click deployment, TOTP/HOTP, browser autofill, offline PWA, encrypted backups and custom themes. 支持一键部署的开源两步验证器。",
-        "stars": 482,
+        "stars": 484,
         "language": "JavaScript",
         "url": "https://github.com/wuzf/2fa",
         "homepage": "https://2fa-dev.wzf.workers.dev",
@@ -33741,8 +33761,8 @@
           "webdav"
         ],
         "created_at": "2024-01-13T13:20:11Z",
-        "pushed_at": "2026-12-21T16:28:39Z",
-        "updated_at": "2026-12-21T04:37:47Z",
+        "pushed_at": "2026-12-22T07:35:35Z",
+        "updated_at": "2026-12-22T11:40:33Z",
         "starred_at": "2026-02-25T14:19:44Z"
       },
       "summary": {
@@ -33835,14 +33855,14 @@
         "repo_id": 1152271803,
         "owner": "AmethystDev-Labs",
         "description": "",
-        "stars": 66,
+        "stars": 65,
         "language": "Python",
         "url": "https://github.com/AmethystDev-Labs/LazyFox",
         "homepage": "",
         "topics": [],
         "created_at": "2026-02-07T16:23:19Z",
         "pushed_at": "2026-02-09T05:58:44Z",
-        "updated_at": "2026-11-27T11:09:27Z",
+        "updated_at": "2026-12-22T09:18:17Z",
         "starred_at": "2026-02-09T06:58:03Z"
       },
       "summary": {
@@ -34164,7 +34184,7 @@
         "repo_id": 1130809465,
         "owner": "Yeachan-Heo",
         "description": "Teams-first Multi-agent orchestration for Claude Code",
-        "stars": 41410,
+        "stars": 41409,
         "language": "TypeScript",
         "url": "https://github.com/Yeachan-Heo/oh-my-claudecode",
         "homepage": "https://oh-my-claudecode.dev",
@@ -34181,8 +34201,8 @@
           "vibe-coding"
         ],
         "created_at": "2026-01-09T03:36:29Z",
-        "pushed_at": "2026-12-22T00:26:47Z",
-        "updated_at": "2026-12-21T19:49:15Z",
+        "pushed_at": "2026-12-22T23:15:15Z",
+        "updated_at": "2026-12-22T22:37:20Z",
         "starred_at": "2026-01-25T03:09:05Z"
       },
       "summary": {
@@ -34243,7 +34263,7 @@
         "repo_id": 1139136822,
         "owner": "CJackHwang",
         "description": "DeepSeek-Compatible Middleware Interface: A technical exploration project in Go, focusing on high-concurrency protocol adaptation. It serves as a reference implementation for converting diverse web protocols into standardized formats.",
-        "stars": 4673,
+        "stars": 4671,
         "language": "Go",
         "url": "https://github.com/CJackHwang/ds2api",
         "homepage": "https://linux.do/u/cjackhwang",
@@ -34265,7 +34285,7 @@
         ],
         "created_at": "2026-01-21T15:14:40Z",
         "pushed_at": "2026-05-10T15:33:52Z",
-        "updated_at": "2026-12-21T17:24:54Z",
+        "updated_at": "2026-12-22T16:18:52Z",
         "starred_at": "2026-02-01T13:39:18Z"
       },
       "summary": {
@@ -34292,7 +34312,7 @@
         "repo_id": 1137362287,
         "owner": "JackyST0",
         "description": "🎯 精选 RSSHub 实用路由推荐，让你的 RSS 阅读更高效！",
-        "stars": 984,
+        "stars": 985,
         "language": "HTML",
         "url": "https://github.com/JackyST0/awesome-rsshub-routes",
         "homepage": "https://jackyst0.github.io/awesome-rsshub-routes/",
@@ -34305,7 +34325,7 @@
         ],
         "created_at": "2026-01-19T09:18:09Z",
         "pushed_at": "2026-12-21T08:21:43Z",
-        "updated_at": "2026-12-21T09:03:24Z",
+        "updated_at": "2026-12-22T05:06:06Z",
         "starred_at": "2026-01-24T16:03:16Z"
       },
       "summary": {
@@ -34332,7 +34352,7 @@
         "repo_id": 1115322337,
         "owner": "iBUHub",
         "description": "A wrapper that exposes Google AI Studio Build as OpenAI, Gemini, and Anthropic compatible APIs.（一个将 Google AI Studio Build 封装为兼容 OpenAI / Gemini / Anthropic 风格 API 的工具）",
-        "stars": 1870,
+        "stars": 1871,
         "language": "JavaScript",
         "url": "https://github.com/iBUHub/AIStudioToAPI",
         "homepage": "",
@@ -34343,7 +34363,7 @@
         ],
         "created_at": "2025-12-12T17:16:28Z",
         "pushed_at": "2026-10-28T06:36:44Z",
-        "updated_at": "2026-12-21T10:18:00Z",
+        "updated_at": "2026-12-22T18:43:46Z",
         "starred_at": "2026-01-25T01:00:27Z"
       },
       "summary": {
@@ -34448,14 +34468,14 @@
         "repo_id": 1036732253,
         "owner": "MoonTechLab",
         "description": "本项目采用 CC BY-NC-SA 协议，禁止任何商业化行为，任何衍生项目必须保留本项目地址并以相同协议开源",
-        "stars": 11137,
+        "stars": 11146,
         "language": "TypeScript",
         "url": "https://github.com/MoonTechLab/LunaTV",
         "homepage": "",
         "topics": [],
         "created_at": "2025-08-12T13:59:33Z",
         "pushed_at": "2026-09-10T07:57:24Z",
-        "updated_at": "2026-12-21T13:34:41Z",
+        "updated_at": "2026-12-22T19:26:35Z",
         "starred_at": "2026-01-24T00:34:44Z"
       },
       "summary": {
@@ -34482,14 +34502,14 @@
         "repo_id": 1084686330,
         "owner": "ZeroDeng01",
         "description": "✨ 现代化代理订阅管理平台 | 智能分类 · 专业测速 · 链式中转 · 流量监控 · TG管理 · JS扩展 | Go+React 全新UI 🌍 Modern Proxy Subscription Manager | Smart Tags · Speed Test · Relays · Monitor · TG Bot · JS Scripts",
-        "stars": 1959,
+        "stars": 1963,
         "language": "Go",
         "url": "https://github.com/ZeroDeng01/sublinkPro",
         "homepage": "https://demo.sublinkpro.dpdns.org",
         "topics": [],
         "created_at": "2025-10-28T02:47:04Z",
-        "pushed_at": "2026-12-22T00:19:06Z",
-        "updated_at": "2026-12-21T17:13:56Z",
+        "pushed_at": "2026-12-22T16:16:58Z",
+        "updated_at": "2026-12-22T09:13:36Z",
         "starred_at": "2026-01-25T14:37:51Z"
       },
       "summary": {
@@ -34516,7 +34536,7 @@
         "repo_id": 1073538908,
         "owner": "chenyme",
         "description": "Multi-account API gateway for Grok Build, Grok Web, and Grok Console",
-        "stars": 7925,
+        "stars": 7927,
         "language": "Go",
         "url": "https://github.com/chenyme/grok2api",
         "homepage": "",
@@ -34530,7 +34550,7 @@
         ],
         "created_at": "2025-10-10T09:00:02Z",
         "pushed_at": "2026-12-16T13:07:18Z",
-        "updated_at": "2026-12-21T08:46:04Z",
+        "updated_at": "2026-12-22T08:03:47Z",
         "starred_at": "2026-01-22T14:55:57Z"
       },
       "summary": {
@@ -34670,7 +34690,7 @@
         "repo_id": 1110782890,
         "owner": "YishenTu",
         "description": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.",
-        "stars": 16354,
+        "stars": 16363,
         "language": "TypeScript",
         "url": "https://github.com/YishenTu/claudian",
         "homepage": "",
@@ -34689,8 +34709,8 @@
           "productivity"
         ],
         "created_at": "2025-12-05T17:58:26Z",
-        "pushed_at": "2026-12-21T13:15:46Z",
-        "updated_at": "2026-12-21T20:35:47Z",
+        "pushed_at": "2026-12-22T06:21:51Z",
+        "updated_at": "2026-12-22T22:47:18Z",
         "starred_at": "2026-01-20T06:02:21Z"
       },
       "summary": {
@@ -34717,7 +34737,7 @@
         "repo_id": 1079084637,
         "owner": "alirezarezvani",
         "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.",
-        "stars": 31522,
+        "stars": 31550,
         "language": "Python",
         "url": "https://github.com/alirezarezvani/claude-skills",
         "homepage": "https://alirezarezvani.medium.com/",
@@ -34745,7 +34765,7 @@
         ],
         "created_at": "2025-10-19T04:04:05Z",
         "pushed_at": "2026-12-05T05:05:04Z",
-        "updated_at": "2026-12-22T00:14:08Z",
+        "updated_at": "2026-12-22T21:14:36Z",
         "starred_at": "2026-01-15T23:44:03Z"
       },
       "summary": {
@@ -34808,7 +34828,7 @@
         "repo_id": 1077850011,
         "owner": "travisvn",
         "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code",
-        "stars": 16161,
+        "stars": 16174,
         "language": "N/A",
         "url": "https://github.com/travisvn/awesome-claude-skills",
         "homepage": "",
@@ -34827,7 +34847,7 @@
         ],
         "created_at": "2025-10-16T20:42:39Z",
         "pushed_at": "2026-04-28T19:30:24Z",
-        "updated_at": "2026-12-21T21:27:15Z",
+        "updated_at": "2026-12-22T22:25:29Z",
         "starred_at": "2026-01-15T23:45:25Z"
       },
       "summary": {
@@ -34900,14 +34920,14 @@
         "repo_id": 1128063451,
         "owner": "huangserva",
         "description": "这是一个基于Claude Skill的**AI人像Prompt生成系统**，能够从特征库中智能组合生成高质量的人像描述Prompt，并具备自动学习和库扩展能力。 核心能力: Prompt生成、特征提取、自动学习、智能审核、版本控制",
-        "stars": 1547,
+        "stars": 1548,
         "language": "Python",
         "url": "https://github.com/huangserva/skill-prompt-generator",
         "homepage": "",
         "topics": [],
         "created_at": "2026-01-05T04:49:44Z",
         "pushed_at": "2026-05-10T09:16:55Z",
-        "updated_at": "2026-12-21T11:33:54Z",
+        "updated_at": "2026-12-22T03:53:05Z",
         "starred_at": "2026-01-15T22:36:14Z"
       },
       "summary": {
@@ -34943,7 +34963,7 @@
         "topics": [],
         "created_at": "2026-01-10T18:01:37Z",
         "pushed_at": "2026-06-26T15:32:40Z",
-        "updated_at": "2026-12-21T08:58:12Z",
+        "updated_at": "2026-12-22T11:44:27Z",
         "starred_at": "2026-01-15T16:16:31Z"
       },
       "summary": {
@@ -34972,7 +34992,7 @@
         "repo_id": 1106663535,
         "owner": "Anionex",
         "description": "一站式原生AI PPT生成应用，几分钟内生成一套幻灯片; 支持上传任意模板图片，上传任意素材&智能解析，一句话/大纲/页面描述自动生成PPT，口头修改指定区域、一键导出可编辑ppt、视频等 - An AI-native slides generator based on nano banana/gpt-image🏞️",
-        "stars": 16248,
+        "stars": 16256,
         "language": "Python",
         "url": "https://github.com/Anionex/banana-slides",
         "homepage": "https://bananaslides.online",
@@ -34989,8 +35009,8 @@
           "text2image"
         ],
         "created_at": "2025-11-29T17:37:26Z",
-        "pushed_at": "2026-12-21T11:09:39Z",
-        "updated_at": "2026-12-21T17:10:31Z",
+        "pushed_at": "2026-12-22T10:59:05Z",
+        "updated_at": "2026-12-22T23:03:07Z",
         "starred_at": "2026-01-14T07:43:04Z"
       },
       "summary": {
@@ -35019,14 +35039,14 @@
         "repo_id": 1093208988,
         "owner": "ztx888",
         "description": "基于官方OpenWebUI，汉化界面提高中文使用体验，增加了模型计费和用量统计",
-        "stars": 1136,
+        "stars": 1135,
         "language": "Python",
         "url": "https://github.com/ztx888/HaloWebUI",
         "homepage": "",
         "topics": [],
         "created_at": "2025-11-10T04:02:33Z",
         "pushed_at": "2026-06-04T17:18:31Z",
-        "updated_at": "2026-12-12T12:24:02Z",
+        "updated_at": "2026-12-22T07:51:30Z",
         "starred_at": "2026-01-14T06:20:31Z"
       },
       "summary": {
@@ -35059,7 +35079,7 @@
         "homepage": "",
         "topics": [],
         "created_at": "2026-01-10T08:59:32Z",
-        "pushed_at": "2026-12-21T02:16:18Z",
+        "pushed_at": "2026-12-22T14:43:08Z",
         "updated_at": "2026-10-10T02:44:24Z",
         "starred_at": "2026-01-15T08:39:50Z"
       },
@@ -35161,14 +35181,14 @@
         "repo_id": 1128267392,
         "owner": "chatfire-AI",
         "description": "🎬 火宝短剧 - 基于AI的一站式短剧生成平台 《一句话生成完整短剧，从剧本到成片全自动化》  Huobao Drama - An AI-Powered End-to-End Short Drama Generator \"One Sentence to Complete Drama: Fully Automated from Script to Final Video\"",
-        "stars": 18583,
+        "stars": 18605,
         "language": "TypeScript",
         "url": "https://github.com/chatfire-AI/huobao-drama",
         "homepage": "",
         "topics": [],
         "created_at": "2026-01-05T11:38:30Z",
         "pushed_at": "2026-12-18T07:55:18Z",
-        "updated_at": "2026-12-21T15:22:19Z",
+        "updated_at": "2026-12-22T18:16:32Z",
         "starred_at": "2026-01-12T08:49:45Z"
       },
       "summary": {
@@ -35303,7 +35323,7 @@
         "repo_id": 971999086,
         "owner": "maillab",
         "description": "An all-in-one email service platform powered by Cloudflare  | 基于 Cloudflare 的一站式邮箱服务平台  | Cloudflare Email 邮箱 Mail",
-        "stars": 17160,
+        "stars": 17192,
         "language": "JavaScript",
         "url": "https://github.com/maillab/cloud-mail",
         "homepage": "https://docs.skymail.ink",
@@ -35316,7 +35336,7 @@
         ],
         "created_at": "2025-04-24T11:36:56Z",
         "pushed_at": "2026-12-10T04:42:06Z",
-        "updated_at": "2026-12-22T00:14:55Z",
+        "updated_at": "2026-12-22T23:11:54Z",
         "starred_at": "2026-01-09T05:06:27Z"
       },
       "summary": {
@@ -35343,14 +35363,14 @@
         "repo_id": 1102384337,
         "owner": "SaladDay",
         "description": "⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI.",
-        "stars": 5734,
+        "stars": 5738,
         "language": "Rust",
         "url": "https://github.com/SaladDay/cc-switch-cli",
         "homepage": "",
         "topics": [],
         "created_at": "2025-11-23T11:15:12Z",
         "pushed_at": "2026-12-10T16:09:50Z",
-        "updated_at": "2026-12-21T14:03:15Z",
+        "updated_at": "2026-12-22T20:30:25Z",
         "starred_at": "2026-01-07T23:27:50Z"
       },
       "summary": {
@@ -35411,7 +35431,7 @@
         "repo_id": 1020672081,
         "owner": "Usagi-org",
         "description": "基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。",
-        "stars": 22645,
+        "stars": 22706,
         "language": "Python",
         "url": "https://github.com/Usagi-org/ai-goofish-monitor",
         "homepage": "",
@@ -35432,7 +35452,7 @@
         ],
         "created_at": "2025-07-16T08:13:41Z",
         "pushed_at": "2026-12-18T02:31:07Z",
-        "updated_at": "2026-12-22T00:45:52Z",
+        "updated_at": "2026-12-22T20:28:04Z",
         "starred_at": "2026-01-13T04:13:47Z"
       },
       "summary": {
@@ -35461,7 +35481,7 @@
         "repo_id": 1128140038,
         "owner": "t8y2",
         "description": "🚀 UniHub - 现代化的跨平台工具集应用，支持强大的插件系统 | Modern cross-platform toolkit with powerful plugin system",
-        "stars": 284,
+        "stars": 287,
         "language": "Vue",
         "url": "https://github.com/t8y2/unihub",
         "homepage": "https://github.com/t8y2/unihub",
@@ -35479,7 +35499,7 @@
         ],
         "created_at": "2026-01-05T07:43:59Z",
         "pushed_at": "2026-04-19T02:46:01Z",
-        "updated_at": "2026-12-21T06:49:54Z",
+        "updated_at": "2026-12-22T07:32:51Z",
         "starred_at": "2026-01-05T09:31:42Z"
       },
       "summary": {
@@ -35512,7 +35532,7 @@
         "homepage": "https://asicd.bond",
         "topics": [],
         "created_at": "2026-01-04T07:04:08Z",
-        "pushed_at": "2026-12-21T15:11:28Z",
+        "pushed_at": "2026-12-22T14:31:49Z",
         "updated_at": "2026-12-19T16:01:14Z",
         "starred_at": "2026-01-08T23:09:13Z"
       },
@@ -35542,7 +35562,7 @@
         "repo_id": 1127793756,
         "owner": "fengshao1227",
         "description": "多模型协作工作流引擎 — /ccg:go 一个命令，AI 自动分析意图、选择策略、编排 Codex + Gemini + Claude 协作执行",
-        "stars": 6006,
+        "stars": 6007,
         "language": "TypeScript",
         "url": "https://github.com/fengshao1227/ccg-workflow",
         "homepage": "https://ccg.fengshao1227.com",
@@ -35563,7 +35583,7 @@
         ],
         "created_at": "2026-01-04T15:56:26Z",
         "pushed_at": "2026-12-15T03:24:16Z",
-        "updated_at": "2026-12-21T20:45:02Z",
+        "updated_at": "2026-12-22T17:52:10Z",
         "starred_at": "2026-01-05T04:51:49Z"
       },
       "summary": {
@@ -35726,7 +35746,7 @@
         "repo_id": 1098665524,
         "owner": "bestruirui",
         "description": "One Hub All LLMs For You | 为个人打造的 LLM API 聚合网关",
-        "stars": 2769,
+        "stars": 2765,
         "language": "TypeScript",
         "url": "https://github.com/bestruirui/octopus",
         "homepage": "",
@@ -35750,7 +35770,7 @@
         ],
         "created_at": "2025-11-18T01:41:03Z",
         "pushed_at": "2026-12-09T02:01:40Z",
-        "updated_at": "2026-12-21T03:36:21Z",
+        "updated_at": "2026-12-22T11:02:51Z",
         "starred_at": "2025-12-24T17:29:04Z"
       },
       "summary": {
@@ -35858,14 +35878,14 @@
         "repo_id": 1045072956,
         "owner": "SzeMeng76",
         "description": "",
-        "stars": 1319,
+        "stars": 1320,
         "language": "TypeScript",
         "url": "https://github.com/SzeMeng76/LunaTV",
         "homepage": "https://lunatv.smone.us",
         "topics": [],
         "created_at": "2025-08-26T16:02:29Z",
         "pushed_at": "2026-12-11T13:26:09Z",
-        "updated_at": "2026-12-20T03:36:51Z",
+        "updated_at": "2026-12-22T12:14:59Z",
         "starred_at": "2025-12-23T05:16:55Z"
       },
       "summary": {
@@ -36043,7 +36063,7 @@
         "topics": [],
         "created_at": "2025-12-11T14:31:35Z",
         "pushed_at": "2026-11-01T15:21:22Z",
-        "updated_at": "2026-12-21T14:10:52Z",
+        "updated_at": "2026-12-22T09:08:17Z",
         "starred_at": "2025-12-16T11:47:36Z"
       },
       "summary": {
@@ -36224,14 +36244,14 @@
         "repo_id": 1106598870,
         "owner": "wttwins",
         "description": "一个基于AI的学生错题本",
-        "stars": 917,
+        "stars": 919,
         "language": "TypeScript",
         "url": "https://github.com/wttwins/wrong-notebook",
         "homepage": "",
         "topics": [],
         "created_at": "2025-11-29T15:12:46Z",
         "pushed_at": "2026-12-13T19:22:20Z",
-        "updated_at": "2026-12-22T00:05:53Z",
+        "updated_at": "2026-12-22T15:40:33Z",
         "starred_at": "2025-12-16T05:26:41Z"
       },
       "summary": {
@@ -36292,14 +36312,14 @@
         "repo_id": 994995137,
         "owner": "Lapis0x0",
         "description": "Agent-native AI assistant — chat, write, whiteboard, learning, all in one.",
-        "stars": 1413,
+        "stars": 1414,
         "language": "TypeScript",
         "url": "https://github.com/Lapis0x0/obsidian-yolo",
         "homepage": "",
         "topics": [],
         "created_at": "2025-06-02T20:00:54Z",
-        "pushed_at": "2026-12-21T09:10:33Z",
-        "updated_at": "2026-12-17T12:37:43Z",
+        "pushed_at": "2026-12-22T09:10:40Z",
+        "updated_at": "2026-12-22T13:02:29Z",
         "starred_at": "2025-12-04T04:26:29Z"
       },
       "summary": {
@@ -36328,7 +36348,7 @@
         "repo_id": 941160149,
         "owner": "CherryHQ",
         "description": "🍒 This is the mobile version of Cherry Studio.",
-        "stars": 4141,
+        "stars": 4139,
         "language": "TypeScript",
         "url": "https://github.com/CherryHQ/cherry-studio-app",
         "homepage": "https://cherry-ai.com",
@@ -36341,8 +36361,8 @@
           "ios"
         ],
         "created_at": "2025-03-01T16:26:52Z",
-        "pushed_at": "2026-12-21T23:21:27Z",
-        "updated_at": "2026-12-21T16:06:12Z",
+        "pushed_at": "2026-12-22T16:32:01Z",
+        "updated_at": "2026-12-22T18:36:53Z",
         "starred_at": "2025-11-05T04:02:23Z"
       },
       "summary": {
@@ -36369,7 +36389,7 @@
         "repo_id": 1008373485,
         "owner": "siteboon",
         "description": "Use Claude Code, OpenCode, Cursor CLI, and Codex on mobile and web with CloudCLI (aka Claude Code UI). CloudCLI is a free open source webui/GUI that helps you manage your Claude Code session and projects remotely.",
-        "stars": 15088,
+        "stars": 15095,
         "language": "TypeScript",
         "url": "https://github.com/siteboon/claudecodeui",
         "homepage": "https://cloudcli.ai",
@@ -36389,8 +36409,8 @@
           "ui"
         ],
         "created_at": "2025-06-25T12:51:12Z",
-        "pushed_at": "2026-12-21T14:10:02Z",
-        "updated_at": "2026-12-21T22:21:20Z",
+        "pushed_at": "2026-12-22T20:54:09Z",
+        "updated_at": "2026-12-22T22:30:24Z",
         "starred_at": "2025-10-22T15:27:37Z"
       },
       "summary": {
@@ -36417,14 +36437,14 @@
         "repo_id": 1061023885,
         "owner": "fish2018",
         "description": "通过对话挖掘用户需求，并自动生成专业的提示词，支持系统/用户提示词优化、效果对比，版本管理和支持即时渲染的操练场，新增通过多轮对话绘图改图，图片逆推提示词、绘图提示词优化，https://yprompt.252035.xyz   公共账号：demo / demo",
-        "stars": 1754,
+        "stars": 1756,
         "language": "N/A",
         "url": "https://github.com/fish2018/YPrompt",
         "homepage": "https://yprompt.252035.xyz/playground/share/UkpYxwO9l9hx",
         "topics": [],
         "created_at": "2025-09-21T04:42:13Z",
         "pushed_at": "2026-01-06T04:52:36Z",
-        "updated_at": "2026-12-20T14:28:32Z",
+        "updated_at": "2026-12-22T14:52:37Z",
         "starred_at": "2025-10-01T16:38:32Z"
       },
       "summary": {
@@ -36720,7 +36740,7 @@
         "repo_id": 834143002,
         "owner": "oiov",
         "description": "一站式域名服务平台，集成短链生成、无限域名邮箱、文件存储和子域名管理，带有管理员面板，支持自部署",
-        "stars": 2301,
+        "stars": 2300,
         "language": "TypeScript",
         "url": "https://github.com/oiov/wr.do",
         "homepage": "https://wr.do",
@@ -36737,7 +36757,7 @@
         ],
         "created_at": "2024-07-26T14:06:39Z",
         "pushed_at": "2026-12-21T04:49:27Z",
-        "updated_at": "2026-12-17T08:56:59Z",
+        "updated_at": "2026-12-22T10:21:55Z",
         "starred_at": "2025-07-12T17:03:15Z"
       },
       "summary": {
@@ -36798,14 +36818,14 @@
         "repo_id": 1009980734,
         "owner": "orion-lib",
         "description": "一个基于 React Native TVOS 和 Expo 构建的播放器，旨在提供流畅的视频观看体验。",
-        "stars": 5737,
+        "stars": 5739,
         "language": "TypeScript",
         "url": "https://github.com/orion-lib/OrionTV",
         "homepage": "https://github.com/zimplexing/OrionTV",
         "topics": [],
         "created_at": "2025-06-28T05:05:24Z",
         "pushed_at": "2026-10-10T08:31:52Z",
-        "updated_at": "2026-12-21T06:05:43Z",
+        "updated_at": "2026-12-22T16:22:49Z",
         "starred_at": "2025-07-06T05:13:44Z"
       },
       "summary": {
@@ -36832,7 +36852,7 @@
         "repo_id": 850267588,
         "owner": "78",
         "description": "An MCP-based chatbot | 一个基于MCP的聊天机器人",
-        "stars": 34901,
+        "stars": 34948,
         "language": "C++",
         "url": "https://github.com/78/xiaozhi-esp32",
         "homepage": "https://xiaozhi.me",
@@ -36843,7 +36863,7 @@
         ],
         "created_at": "2024-08-31T10:08:16Z",
         "pushed_at": "2026-12-21T02:51:42Z",
-        "updated_at": "2026-12-21T21:45:24Z",
+        "updated_at": "2026-12-22T22:31:41Z",
         "starred_at": "2025-07-01T15:06:36Z"
       },
       "summary": {
@@ -36906,14 +36926,14 @@
         "repo_id": 994681424,
         "owner": "aki66938",
         "description": "📕 小红书创作者MCP工具包 - 支持与AI客户端集成的内容创作和发布工具",
-        "stars": 1368,
+        "stars": 1369,
         "language": "Python",
         "url": "https://github.com/aki66938/xhs-toolkit",
         "homepage": "",
         "topics": [],
         "created_at": "2025-06-02T10:14:35Z",
         "pushed_at": "2026-06-13T14:44:27Z",
-        "updated_at": "2026-12-18T09:54:08Z",
+        "updated_at": "2026-12-22T04:37:36Z",
         "starred_at": "2025-06-23T16:27:23Z"
       },
       "summary": {
@@ -37046,7 +37066,7 @@
           "aicoding"
         ],
         "created_at": "2025-05-31T02:56:37Z",
-        "pushed_at": "2026-12-21T03:48:31Z",
+        "pushed_at": "2026-12-22T05:46:20Z",
         "updated_at": "2026-12-21T13:02:33Z",
         "starred_at": "2025-06-06T14:12:25Z"
       },
@@ -37122,7 +37142,7 @@
         ],
         "created_at": "2025-06-13T09:10:18Z",
         "pushed_at": "2026-09-03T05:59:31Z",
-        "updated_at": "2026-12-18T07:44:29Z",
+        "updated_at": "2026-12-22T11:00:52Z",
         "starred_at": "2025-06-15T06:56:19Z"
       },
       "summary": {
@@ -37188,7 +37208,7 @@
         "repo_id": 808144141,
         "owner": "DigitalPlatDev",
         "description": "Free domain registration and practical DNS learning resources for everyone.",
-        "stars": 211970,
+        "stars": 212062,
         "language": "Markdown",
         "url": "https://github.com/DigitalPlatDev/FreeDomain",
         "homepage": "https://dashboard.digitalplat.org",
@@ -37211,7 +37231,7 @@
         ],
         "created_at": "2024-05-30T13:23:00Z",
         "pushed_at": "2026-08-12T10:36:46Z",
-        "updated_at": "2026-12-22T00:36:38Z",
+        "updated_at": "2026-12-22T22:48:17Z",
         "starred_at": "2025-05-06T05:18:59Z"
       },
       "summary": {
@@ -37238,7 +37258,7 @@
         "repo_id": 935604638,
         "owner": "Fosowl",
         "description": "Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity.",
-        "stars": 27760,
+        "stars": 27764,
         "language": "Python",
         "url": "https://github.com/Fosowl/agenticSeek",
         "homepage": "http://agenticseek.tech",
@@ -37254,7 +37274,7 @@
         ],
         "created_at": "2025-02-19T18:03:06Z",
         "pushed_at": "2026-12-20T11:24:21Z",
-        "updated_at": "2026-12-21T18:15:04Z",
+        "updated_at": "2026-12-22T20:09:18Z",
         "starred_at": "2025-06-03T06:24:17Z"
       },
       "summary": {
@@ -37281,7 +37301,7 @@
         "repo_id": 574523116,
         "owner": "f",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "stars": 180489,
+        "stars": 180577,
         "language": "MDX",
         "url": "https://github.com/f/prompts.chat",
         "homepage": "https://prompts.chat",
@@ -37306,8 +37326,8 @@
           "typescript"
         ],
         "created_at": "2022-12-05T13:54:13Z",
-        "pushed_at": "2026-12-21T07:07:22Z",
-        "updated_at": "2026-12-22T00:22:59Z",
+        "pushed_at": "2026-12-22T07:02:49Z",
+        "updated_at": "2026-12-22T23:00:28Z",
         "starred_at": "2025-04-17T12:25:14Z"
       },
       "summary": {
@@ -37390,7 +37410,7 @@
         ],
         "created_at": "2024-08-06T05:20:16Z",
         "pushed_at": "2026-12-21T07:48:28Z",
-        "updated_at": "2026-12-21T18:18:52Z",
+        "updated_at": "2026-12-22T14:32:00Z",
         "starred_at": "2025-04-17T12:11:52Z"
       },
       "summary": {
@@ -37512,14 +37532,14 @@
         "repo_id": 957875037,
         "owner": "zhtyyx",
         "description": "One-Stop Retail Inventory Solution",
-        "stars": 1657,
+        "stars": 1658,
         "language": "HTML",
         "url": "https://github.com/zhtyyx/ioe",
         "homepage": "https://ioea.xianist.com/",
         "topics": [],
         "created_at": "2025-03-31T09:29:10Z",
-        "pushed_at": "2026-10-08T09:47:59Z",
-        "updated_at": "2026-12-20T13:51:42Z",
+        "pushed_at": "2026-12-22T08:11:30Z",
+        "updated_at": "2026-12-22T22:20:14Z",
         "starred_at": "2025-03-31T13:45:13Z"
       },
       "summary": {
@@ -37546,7 +37566,7 @@
         "repo_id": 841472636,
         "owner": "linyqh",
         "description": "利用 AI 大模型，一键解说并剪辑视频",
-        "stars": 12179,
+        "stars": 12188,
         "language": "Python",
         "url": "https://github.com/linyqh/NarratoAI",
         "homepage": "https://www.narratoai.cn",
@@ -37560,7 +37580,7 @@
         ],
         "created_at": "2024-08-12T13:29:01Z",
         "pushed_at": "2026-10-24T17:22:04Z",
-        "updated_at": "2026-12-22T00:43:25Z",
+        "updated_at": "2026-12-22T20:18:03Z",
         "starred_at": "2025-03-12T18:10:51Z"
       },
       "summary": {
@@ -37939,7 +37959,7 @@
         "repo_id": 123220152,
         "owner": "FreeTubeApp",
         "description": "An Open Source YouTube app for privacy",
-        "stars": 22775,
+        "stars": 22779,
         "language": "Vue",
         "url": "https://github.com/FreeTubeApp/FreeTube",
         "homepage": "https://freetubeapp.io/",
@@ -37952,8 +37972,8 @@
           "youtube"
         ],
         "created_at": "2018-02-28T02:54:01Z",
-        "pushed_at": "2026-12-21T13:51:51Z",
-        "updated_at": "2026-12-21T23:57:12Z",
+        "pushed_at": "2026-12-22T11:13:48Z",
+        "updated_at": "2026-12-22T21:41:06Z",
         "starred_at": "2025-02-26T08:15:21Z"
       },
       "summary": {
@@ -38001,8 +38021,8 @@
           "windows"
         ],
         "created_at": "2016-09-22T22:58:21Z",
-        "pushed_at": "2026-12-20T01:31:00Z",
-        "updated_at": "2026-12-21T21:32:53Z",
+        "pushed_at": "2026-12-22T02:58:06Z",
+        "updated_at": "2026-12-22T23:12:59Z",
         "starred_at": "2025-02-26T02:49:53Z"
       },
       "summary": {
@@ -38063,7 +38083,7 @@
         "repo_id": 874718872,
         "owner": "modstart-lib",
         "description": "AIGCPanel 是一个简单易用的一站式AI数字人系统，支持视频合成、声音合成、声音克隆，简化本地模型管理、一键导入和使用AI模型。",
-        "stars": 5933,
+        "stars": 5939,
         "language": "TypeScript",
         "url": "https://github.com/modstart-lib/aigcpanel",
         "homepage": "https://aigcpanel.com/?utm_source=github",
@@ -38083,7 +38103,7 @@
         ],
         "created_at": "2024-10-18T10:38:33Z",
         "pushed_at": "2026-12-15T10:43:19Z",
-        "updated_at": "2026-12-21T18:58:06Z",
+        "updated_at": "2026-12-22T18:11:27Z",
         "starred_at": "2025-02-25T09:00:08Z"
       },
       "summary": {
@@ -38116,7 +38136,7 @@
         "homepage": "https://awesome-ollama-server.vercel.app",
         "topics": [],
         "created_at": "2025-02-24T13:08:38Z",
-        "pushed_at": "2026-12-21T19:36:58Z",
+        "pushed_at": "2026-12-22T17:17:54Z",
         "updated_at": "2026-12-08T23:18:37Z",
         "starred_at": "2025-02-25T00:09:33Z"
       },
@@ -38144,7 +38164,7 @@
         "repo_id": 625486047,
         "owner": "n4ze3m",
         "description": "Use your locally running AI models to assist you in your web browsing",
-        "stars": 8388,
+        "stars": 8391,
         "language": "TypeScript",
         "url": "https://github.com/n4ze3m/page-assist",
         "homepage": "https://chromewebstore.google.com/detail/page-assist-a-web-ui-for/jfgfiigpkhlkbnfnbobbkinehhfdhndo",
@@ -38157,7 +38177,7 @@
         ],
         "created_at": "2023-04-09T09:00:13Z",
         "pushed_at": "2026-12-20T15:22:51Z",
-        "updated_at": "2026-12-21T17:41:28Z",
+        "updated_at": "2026-12-22T21:57:22Z",
         "starred_at": "2025-02-20T13:21:05Z"
       },
       "summary": {
@@ -38184,7 +38204,7 @@
         "repo_id": 243950408,
         "owner": "Anduin2017",
         "description": "Programmer's guide about how to cook at home.",
-        "stars": 104976,
+        "stars": 104999,
         "language": "N/A",
         "url": "https://github.com/Anduin2017/HowToCook",
         "homepage": "https://howtocook.aiursoft.com",
@@ -38197,7 +38217,7 @@
         ],
         "created_at": "2020-02-29T10:43:49Z",
         "pushed_at": "2026-12-20T12:38:24Z",
-        "updated_at": "2026-12-21T22:35:42Z",
+        "updated_at": "2026-12-22T16:44:19Z",
         "starred_at": "2025-02-25T08:50:53Z"
       },
       "summary": {
@@ -38224,7 +38244,7 @@
         "repo_id": 551376520,
         "owner": "tw93",
         "description": "Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.",
-        "stars": 64642,
+        "stars": 64658,
         "language": "Rust",
         "url": "https://github.com/tw93/Pake",
         "homepage": "https://pake.run",
@@ -38249,8 +38269,8 @@
           "youtube"
         ],
         "created_at": "2022-10-14T09:32:57Z",
-        "pushed_at": "2026-12-20T00:06:36Z",
-        "updated_at": "2026-12-21T23:16:57Z",
+        "pushed_at": "2026-12-22T07:14:14Z",
+        "updated_at": "2026-12-22T22:38:13Z",
         "starred_at": "2025-02-23T16:00:37Z"
       },
       "summary": {
@@ -38345,14 +38365,14 @@
         "repo_id": 684355571,
         "owner": "qist",
         "description": "OK影视、tvbox配置文件，如果喜欢，请Fork自用。使用前请仔细阅读仓库说明，一旦使用将被视为你已了解。",
-        "stars": 14071,
+        "stars": 14097,
         "language": "JavaScript",
         "url": "https://github.com/qist/tvbox",
         "homepage": "",
         "topics": [],
         "created_at": "2023-08-29T01:07:25Z",
-        "pushed_at": "2026-12-21T05:28:05Z",
-        "updated_at": "2026-12-22T00:34:28Z",
+        "pushed_at": "2026-12-22T05:27:29Z",
+        "updated_at": "2026-12-22T22:00:35Z",
         "starred_at": "2025-01-17T04:27:16Z"
       },
       "summary": {
@@ -38379,7 +38399,7 @@
         "repo_id": 323965659,
         "owner": "AlistGo",
         "description": "🗂️A file list/WebDAV program that supports multiple storages, powered by Gin and Solidjs. / 一个支持多存储的文件列表/WebDAV程序，使用 Gin 和 Solidjs。",
-        "stars": 50553,
+        "stars": 50558,
         "language": "Go",
         "url": "https://github.com/AlistGo/alist",
         "homepage": "https://alistgo.com",
@@ -38393,7 +38413,7 @@
         ],
         "created_at": "2020-12-23T17:40:29Z",
         "pushed_at": "2026-12-20T02:00:47Z",
-        "updated_at": "2026-12-21T21:40:02Z",
+        "updated_at": "2026-12-22T16:43:56Z",
         "starred_at": "2025-01-14T18:07:35Z"
       },
       "summary": {
@@ -38552,14 +38572,14 @@
         "repo_id": 910702543,
         "owner": "Ackites",
         "description": "🌍 免 Root 的 SIM 卡国家码修改工具 | 解决国际漫游时的兼容性问题，帮助使用海外 SIM 卡获得更好的本地化体验，解锁运营商限制，突破区域限制",
-        "stars": 10129,
+        "stars": 10143,
         "language": "Kotlin",
         "url": "https://github.com/Ackites/Nrfr",
         "homepage": "https://x.com/intent/follow?screen_name=actkites",
         "topics": [],
         "created_at": "2025-01-01T05:57:30Z",
         "pushed_at": "2025-07-16T01:08:53Z",
-        "updated_at": "2026-12-21T18:15:37Z",
+        "updated_at": "2026-12-22T22:29:06Z",
         "starred_at": "2025-01-01T11:59:45Z"
       },
       "summary": {
@@ -38586,7 +38606,7 @@
         "repo_id": 729446906,
         "owner": "version-fox",
         "description": "A cross-platform and extendable version manager with support for Java, Node.js, Golang, Python, Flutter, .NET & more",
-        "stars": 4026,
+        "stars": 4027,
         "language": "Go",
         "url": "https://github.com/version-fox/vfox",
         "homepage": "https://vfox.dev",
@@ -38611,8 +38631,8 @@
           "zsh"
         ],
         "created_at": "2023-12-09T08:57:59Z",
-        "pushed_at": "2026-12-21T07:42:36Z",
-        "updated_at": "2026-12-21T05:58:02Z",
+        "pushed_at": "2026-12-22T14:43:18Z",
+        "updated_at": "2026-12-22T17:37:01Z",
         "starred_at": "2024-12-29T16:25:01Z"
       },
       "summary": {
@@ -38745,7 +38765,7 @@
         "repo_id": 643368591,
         "owner": "Virtual-Browser",
         "description": "Free anti fingerprint browser, 指纹浏览器, 隐私浏览器, 防识别浏览器, 反识别浏览器, 防关联浏览器, 免费的web3空投专用指纹浏览器 https://virtualbrowser.cc/?src=github",
-        "stars": 3350,
+        "stars": 3352,
         "language": "Vue",
         "url": "https://github.com/Virtual-Browser/VirtualBrowser",
         "homepage": "https://virtualbrowser.cc/?src=github",
@@ -38761,7 +38781,7 @@
         ],
         "created_at": "2023-05-20T23:52:37Z",
         "pushed_at": "2026-12-12T13:35:51Z",
-        "updated_at": "2026-12-21T11:04:32Z",
+        "updated_at": "2026-12-22T19:26:58Z",
         "starred_at": "2024-12-29T12:35:06Z"
       },
       "summary": {
@@ -38826,7 +38846,7 @@
         "repo_id": 832452447,
         "owner": "web-infra-dev",
         "description": "Use the UI like a user. E2E testing in natural language.",
-        "stars": 16032,
+        "stars": 16040,
         "language": "TypeScript",
         "url": "https://github.com/web-infra-dev/midscene",
         "homepage": "https://midscenejs.com",
@@ -38836,8 +38856,8 @@
           "javascript"
         ],
         "created_at": "2024-07-23T04:03:50Z",
-        "pushed_at": "2026-12-21T18:27:36Z",
-        "updated_at": "2026-12-21T22:20:15Z",
+        "pushed_at": "2026-12-22T12:23:23Z",
+        "updated_at": "2026-12-22T10:49:44Z",
         "starred_at": "2024-12-19T16:14:48Z"
       },
       "summary": {
@@ -38934,7 +38954,7 @@
         "repo_id": 631254164,
         "owner": "songquanpeng",
         "description": "LLM API 管理 & 分发系统，支持 OpenAI、Azure、Anthropic Claude、Google Gemini、DeepSeek、字节豆包、ChatGLM、文心一言、讯飞星火、通义千问、360 智脑、腾讯混元等主流模型，统一 API 适配，可用于 key 管理与二次分发。单可执行文件，提供 Docker 镜像，一键部署，开箱即用。LLM API management & key redistribution system, unifying multiple providers under a single API. Single binary, Docker-ready, with an English UI.",
-        "stars": 37601,
+        "stars": 37604,
         "language": "JavaScript",
         "url": "https://github.com/songquanpeng/one-api",
         "homepage": "https://oneapi.justsong.cn/",
@@ -38953,7 +38973,7 @@
         ],
         "created_at": "2023-04-22T12:39:24Z",
         "pushed_at": "2026-01-09T03:26:43Z",
-        "updated_at": "2026-12-21T20:41:03Z",
+        "updated_at": "2026-12-22T20:02:47Z",
         "starred_at": "2025-01-04T16:51:52Z"
       },
       "summary": {
@@ -39159,7 +39179,7 @@
         "repo_id": 877230294,
         "owner": "blinkospace",
         "description": "An open-source, self-hosted personal AI note tool prioritizing privacy, built using TypeScript .",
-        "stars": 11317,
+        "stars": 11318,
         "language": "TypeScript",
         "url": "https://github.com/blinkospace/blinko",
         "homepage": "https://blinko.space",
@@ -39175,7 +39195,7 @@
         ],
         "created_at": "2024-10-23T10:04:59Z",
         "pushed_at": "2026-12-08T14:05:26Z",
-        "updated_at": "2026-12-21T20:28:10Z",
+        "updated_at": "2026-12-22T22:20:36Z",
         "starred_at": "2024-12-08T15:47:26Z"
       },
       "summary": {
@@ -39284,7 +39304,7 @@
         "repo_id": 834421850,
         "owner": "7Sageer",
         "description": "One Worker, All Subscriptions",
-        "stars": 5717,
+        "stars": 5719,
         "language": "JavaScript",
         "url": "https://github.com/7Sageer/sublink-worker",
         "homepage": "https://sublink.works/",
@@ -39300,7 +39320,7 @@
         ],
         "created_at": "2024-07-27T08:09:07Z",
         "pushed_at": "2026-12-01T12:42:07Z",
-        "updated_at": "2026-12-21T22:05:37Z",
+        "updated_at": "2026-12-22T17:27:17Z",
         "starred_at": "2024-11-25T16:03:40Z"
       },
       "summary": {
@@ -39475,7 +39495,7 @@
         "repo_id": 199570071,
         "owner": "2dust",
         "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
-        "stars": 123391,
+        "stars": 123476,
         "language": "C#",
         "url": "https://github.com/2dust/v2rayN",
         "homepage": "https://v2rayn.2dust.link",
@@ -39493,8 +39513,8 @@
           "xtls"
         ],
         "created_at": "2019-07-30T03:47:24Z",
-        "pushed_at": "2026-12-21T18:46:23Z",
-        "updated_at": "2026-12-22T00:46:48Z",
+        "pushed_at": "2026-12-22T18:45:33Z",
+        "updated_at": "2026-12-22T23:04:49Z",
         "starred_at": "2024-11-17T16:13:01Z"
       },
       "summary": {
@@ -39521,7 +39541,7 @@
         "repo_id": 722152303,
         "owner": "jason5ng32",
         "description": "The best IP Toolbox. Check your IP address & geolocation, test IP for WebRTC and DNS IP leaks, run an IP quality check, browser fingerprint check, website availability check, network speed test, global latency test, MTR test, Whois search, and more.",
-        "stars": 12608,
+        "stars": 12615,
         "language": "JavaScript",
         "url": "https://github.com/jason5ng32/MyIP",
         "homepage": "https://ipcheck.ing",
@@ -39549,7 +39569,7 @@
         ],
         "created_at": "2023-11-22T14:46:07Z",
         "pushed_at": "2026-12-21T01:17:03Z",
-        "updated_at": "2026-12-21T21:38:17Z",
+        "updated_at": "2026-12-22T22:26:02Z",
         "starred_at": "2024-11-17T14:58:40Z"
       },
       "summary": {
@@ -39956,7 +39976,7 @@
         "repo_id": 667532295,
         "owner": "coaidev",
         "description": "🚀 Next Gen Multi-tenant AI One-Stop Solution. Builtin Admin & Billing System. Enterprise-Grade Unified LLM Gateway Support for 200+ Models And 35+ Providers, Load Balacing w/ Priority-base Routing, Cost Management, Chat Share, Cloud Sync, Credit/Subscription Billing, All File Parsing, Web Search, Built-in Model Cache.",
-        "stars": 9341,
+        "stars": 9339,
         "language": "TypeScript",
         "url": "https://github.com/coaidev/coai",
         "homepage": "https://coai.dev",
@@ -39975,7 +39995,7 @@
         ],
         "created_at": "2023-07-17T18:09:57Z",
         "pushed_at": "2026-03-12T10:00:31Z",
-        "updated_at": "2026-12-21T12:56:34Z",
+        "updated_at": "2026-12-22T09:18:35Z",
         "starred_at": "2024-11-03T02:48:55Z"
       },
       "summary": {
@@ -40036,7 +40056,7 @@
         "repo_id": 488641606,
         "owner": "agno-agi",
         "description": "The proactive agent platform",
-        "stars": 43575,
+        "stars": 43582,
         "language": "Python",
         "url": "https://github.com/agno-agi/agno",
         "homepage": "https://docs.agno.com",
@@ -40048,8 +40068,8 @@
           "python"
         ],
         "created_at": "2022-05-04T15:23:02Z",
-        "pushed_at": "2026-12-21T23:09:43Z",
-        "updated_at": "2026-12-21T19:50:35Z",
+        "pushed_at": "2026-12-22T21:27:16Z",
+        "updated_at": "2026-12-22T21:25:41Z",
         "starred_at": "2024-10-31T17:16:12Z"
       },
       "summary": {
@@ -40179,7 +40199,7 @@
         "repo_id": 704881002,
         "owner": "hanxi",
         "description": "使用小爱音箱播放音乐，音乐使用 yt-dlp 下载。",
-        "stars": 10236,
+        "stars": 10237,
         "language": "Python",
         "url": "https://github.com/hanxi/xiaomusic",
         "homepage": "http://xdocs.hanxi.cc/",
@@ -40197,7 +40217,7 @@
         ],
         "created_at": "2023-10-14T11:39:58Z",
         "pushed_at": "2026-12-07T10:04:25Z",
-        "updated_at": "2026-12-21T22:21:30Z",
+        "updated_at": "2026-12-22T05:01:26Z",
         "starred_at": "2024-10-19T09:15:39Z"
       },
       "summary": {
@@ -40308,7 +40328,7 @@
         "topics": [],
         "created_at": "2022-07-03T04:42:09Z",
         "pushed_at": "2026-02-27T03:16:18Z",
-        "updated_at": "2026-12-21T14:43:29Z",
+        "updated_at": "2026-12-22T04:09:03Z",
         "starred_at": "2024-10-17T02:41:41Z"
       },
       "summary": {
@@ -40335,14 +40355,14 @@
         "repo_id": 543049787,
         "owner": "gaotianliuyun",
         "description": "FongMi影视和tvbox配置文件，如果喜欢，请Fork自用。使用前请仔细阅读仓库说明，一旦使用将被视为你已了解。",
-        "stars": 8496,
+        "stars": 8511,
         "language": "JavaScript",
         "url": "https://github.com/gaotianliuyun/gao",
         "homepage": "",
         "topics": [],
         "created_at": "2022-09-29T10:06:05Z",
         "pushed_at": "2024-11-17T14:05:27Z",
-        "updated_at": "2026-12-21T18:57:12Z",
+        "updated_at": "2026-12-22T14:12:58Z",
         "starred_at": "2024-10-13T07:38:56Z"
       },
       "summary": {
@@ -40417,14 +40437,14 @@
         "repo_id": 562389618,
         "owner": "power721",
         "description": "AList proxy server for TvBox, support playlist and search. ",
-        "stars": 3205,
+        "stars": 3206,
         "language": "Java",
         "url": "https://github.com/power721/alist-tvbox",
         "homepage": "https://hub.docker.com/r/haroldli/xiaoya-tvbox",
         "topics": [],
         "created_at": "2022-11-06T07:36:51Z",
         "pushed_at": "2026-12-17T11:38:46Z",
-        "updated_at": "2026-12-21T06:28:40Z",
+        "updated_at": "2026-12-22T05:15:15Z",
         "starred_at": "2024-10-13T06:19:28Z"
       },
       "summary": {
@@ -40451,7 +40471,7 @@
         "repo_id": 414027423,
         "owner": "xushengfeng",
         "description": "截屏 离线OCR 搜索翻译 以图搜图 贴图 录屏 万向滚动截屏 屏幕翻译   Screenshot  Offline OCR   Search   Translate   Search for picture   Paste the picture on the screen   Screen recorder   Omnidirectional scrolling screenshot   Screen translator  支持Windows Linux macOS",
-        "stars": 7647,
+        "stars": 7650,
         "language": "TypeScript",
         "url": "https://github.com/xushengfeng/eSearch",
         "homepage": "https://esearch-app.netlify.app/",
@@ -40479,7 +40499,7 @@
         ],
         "created_at": "2021-10-06T01:06:58Z",
         "pushed_at": "2026-12-18T04:42:51Z",
-        "updated_at": "2026-12-21T14:30:24Z",
+        "updated_at": "2026-12-22T10:41:55Z",
         "starred_at": "2024-10-13T17:14:39Z"
       },
       "summary": {
@@ -40506,7 +40526,7 @@
         "repo_id": 803866357,
         "owner": "openRin",
         "description": "🌸A fast, modular open-source blogging platform built on Cloudflare's free tier.",
-        "stars": 3182,
+        "stars": 3186,
         "language": "TypeScript",
         "url": "https://github.com/openRin/Rin",
         "homepage": "https://docs.openrin.org",
@@ -40522,8 +40542,8 @@
           "workerd"
         ],
         "created_at": "2024-05-21T14:14:13Z",
-        "pushed_at": "2026-12-21T15:01:52Z",
-        "updated_at": "2026-12-21T16:52:11Z",
+        "pushed_at": "2026-12-22T15:59:59Z",
+        "updated_at": "2026-12-22T13:42:28Z",
         "starred_at": "2024-10-13T07:36:24Z"
       },
       "summary": {
@@ -40631,7 +40651,7 @@
         "repo_id": 639195966,
         "owner": "kyegomez",
         "description": "The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai",
-        "stars": 7479,
+        "stars": 7481,
         "language": "Python",
         "url": "https://github.com/kyegomez/swarms",
         "homepage": "https://docs.swarms.world",
@@ -40656,8 +40676,8 @@
           "tree-of-thoughts"
         ],
         "created_at": "2023-05-11T01:09:00Z",
-        "pushed_at": "2026-12-21T21:34:54Z",
-        "updated_at": "2026-12-21T17:04:36Z",
+        "pushed_at": "2026-12-22T21:37:00Z",
+        "updated_at": "2026-12-22T18:08:01Z",
         "starred_at": "2024-10-12T05:22:56Z"
       },
       "summary": {
@@ -40686,7 +40706,7 @@
         "repo_id": 92111509,
         "owner": "TriliumNext",
         "description": "Build your personal knowledge base with Trilium Notes",
-        "stars": 39589,
+        "stars": 39632,
         "language": "TypeScript",
         "url": "https://github.com/TriliumNext/Trilium",
         "homepage": "https://triliumnotes.org",
@@ -40712,8 +40732,8 @@
           "wiki"
         ],
         "created_at": "2017-05-23T00:30:20Z",
-        "pushed_at": "2026-12-21T21:37:25Z",
-        "updated_at": "2026-12-22T00:27:33Z",
+        "pushed_at": "2026-12-22T22:18:04Z",
+        "updated_at": "2026-12-22T23:15:13Z",
         "starred_at": "2024-10-10T03:37:19Z"
       },
       "summary": {
@@ -40740,14 +40760,14 @@
         "repo_id": 749412659,
         "owner": "Huibq",
         "description": "洛雪音乐音源、MusicFree音源、落雪音乐音源",
-        "stars": 8004,
+        "stars": 8013,
         "language": "JavaScript",
         "url": "https://github.com/Huibq/keep-alive",
         "homepage": "https://lxmusicapi.onrender.com",
         "topics": [],
         "created_at": "2024-01-28T14:13:41Z",
         "pushed_at": "2026-01-21T15:25:14Z",
-        "updated_at": "2026-12-21T15:33:59Z",
+        "updated_at": "2026-12-22T18:14:43Z",
         "starred_at": "2024-10-08T21:53:05Z"
       },
       "summary": {
@@ -40918,7 +40938,7 @@
         "repo_id": 28058713,
         "owner": "henrypp",
         "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
-        "stars": 11815,
+        "stars": 11839,
         "language": "C",
         "url": "https://github.com/henrypp/memreduct",
         "homepage": "",
@@ -40934,7 +40954,7 @@
         ],
         "created_at": "2014-12-15T22:12:13Z",
         "pushed_at": "2026-12-06T10:55:44Z",
-        "updated_at": "2026-12-22T00:26:41Z",
+        "updated_at": "2026-12-22T16:32:04Z",
         "starred_at": "2024-09-30T09:19:30Z"
       },
       "summary": {
@@ -40997,7 +41017,7 @@
         "repo_id": 717197250,
         "owner": "QuantumNous",
         "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
-        "stars": 53940,
+        "stars": 54018,
         "language": "Go",
         "url": "https://github.com/QuantumNous/new-api",
         "homepage": "https://www.newapi.ai",
@@ -41015,8 +41035,8 @@
           "self-hosted"
         ],
         "created_at": "2023-11-10T19:33:36Z",
-        "pushed_at": "2026-12-21T09:07:12Z",
-        "updated_at": "2026-12-22T00:43:03Z",
+        "pushed_at": "2026-12-22T16:16:17Z",
+        "updated_at": "2026-12-22T22:45:30Z",
         "starred_at": "2024-09-26T11:25:44Z"
       },
       "summary": {
@@ -41116,14 +41136,14 @@
         "repo_id": 838389596,
         "owner": "anghunk",
         "description": "LinuxDo Scripts 扩展，功能持续更新，欢迎提出新想法！已上架 Chrome Web Store 和 Firefox 商店！文档地址：https://linuxdo-scripts.zishu.me",
-        "stars": 2876,
+        "stars": 2877,
         "language": "Vue",
         "url": "https://github.com/anghunk/linuxdo-scripts",
         "homepage": "https://chromewebstore.google.com/detail/fbgblmjbeebanackldpbmpacppflgmlj",
         "topics": [],
         "created_at": "2024-08-05T14:40:29Z",
         "pushed_at": "2026-11-02T06:40:18Z",
-        "updated_at": "2026-12-19T18:29:44Z",
+        "updated_at": "2026-12-22T08:18:09Z",
         "starred_at": "2024-09-25T18:44:53Z"
       },
       "summary": {
@@ -41186,7 +41206,7 @@
         "repo_id": 827005317,
         "owner": "e2b-dev",
         "description": "Open-source Next.js template for building apps that are fully generated by AI. By E2B.",
-        "stars": 6427,
+        "stars": 6428,
         "language": "TypeScript",
         "url": "https://github.com/e2b-dev/fragments",
         "homepage": "https://fragments.e2b.dev",
@@ -41207,7 +41227,7 @@
         ],
         "created_at": "2024-07-10T20:31:32Z",
         "pushed_at": "2026-12-21T23:00:49Z",
-        "updated_at": "2026-12-21T21:48:58Z",
+        "updated_at": "2026-12-22T13:32:53Z",
         "starred_at": "2024-09-23T15:55:51Z"
       },
       "summary": {
@@ -41234,14 +41254,14 @@
         "repo_id": 140086514,
         "owner": "xiyoufang",
         "description": "基于Cocos2d-X 3.17 跨平台单机麻将，商业级麻将算法、AI算法",
-        "stars": 445,
+        "stars": 446,
         "language": "C++",
         "url": "https://github.com/xiyoufang/mahjong",
         "homepage": "",
         "topics": [],
         "created_at": "2018-07-07T13:25:01Z",
         "pushed_at": "2018-07-08T10:36:56Z",
-        "updated_at": "2026-12-19T13:54:00Z",
+        "updated_at": "2026-12-22T10:12:22Z",
         "starred_at": "2024-09-19T18:21:07Z"
       },
       "summary": {
@@ -41392,14 +41412,14 @@
         "repo_id": 829257235,
         "owner": "svcvit",
         "description": "分享一些好用的 Dify DSL 工作流程，自用、学习两相宜。 Sharing some Dify workflows.",
-        "stars": 10815,
+        "stars": 10813,
         "language": "N/A",
         "url": "https://github.com/svcvit/Awesome-Dify-Workflow",
         "homepage": "",
         "topics": [],
         "created_at": "2024-07-16T04:42:27Z",
         "pushed_at": "2026-12-21T14:15:21Z",
-        "updated_at": "2026-12-21T05:52:28Z",
+        "updated_at": "2026-12-22T12:19:01Z",
         "starred_at": "2024-09-13T02:32:37Z"
       },
       "summary": {
@@ -41432,7 +41452,7 @@
         "homepage": "",
         "topics": [],
         "created_at": "2024-03-02T02:48:03Z",
-        "pushed_at": "2026-12-21T21:36:27Z",
+        "pushed_at": "2026-12-22T19:01:42Z",
         "updated_at": "2026-11-12T16:47:54Z",
         "starred_at": "2024-09-13T04:10:23Z"
       },
@@ -41460,7 +41480,7 @@
         "repo_id": 747578582,
         "owner": "B3o",
         "description": "收集GPTS的prompt  /   Collect the prompt of GPTS",
-        "stars": 1800,
+        "stars": 1799,
         "language": "N/A",
         "url": "https://github.com/B3o/GPTS-Prompt-Collection",
         "homepage": "",
@@ -41474,7 +41494,7 @@
         ],
         "created_at": "2024-01-24T08:09:40Z",
         "pushed_at": "2025-12-24T18:43:20Z",
-        "updated_at": "2026-12-21T07:35:01Z",
+        "updated_at": "2026-12-22T16:39:28Z",
         "starred_at": "2024-09-09T15:41:52Z"
       },
       "summary": {
@@ -41600,7 +41620,7 @@
         ],
         "created_at": "2023-03-31T12:23:09Z",
         "pushed_at": "2026-08-13T12:38:19Z",
-        "updated_at": "2026-12-21T20:51:14Z",
+        "updated_at": "2026-12-22T19:45:05Z",
         "starred_at": "2024-08-15T16:18:08Z"
       },
       "summary": {
@@ -41629,7 +41649,7 @@
         "repo_id": 805155266,
         "owner": "CherryHQ",
         "description": "Your AI workspace for models, agents, and productivity.",
-        "stars": 54679,
+        "stars": 54718,
         "language": "TypeScript",
         "url": "https://github.com/CherryHQ/cherry-studio",
         "homepage": "https://cherryai.com",
@@ -41649,8 +41669,8 @@
           "rag"
         ],
         "created_at": "2024-05-24T01:56:26Z",
-        "pushed_at": "2026-12-22T00:34:27Z",
-        "updated_at": "2026-12-22T00:36:07Z",
+        "pushed_at": "2026-12-22T23:11:07Z",
+        "updated_at": "2026-12-22T21:39:40Z",
         "starred_at": "2024-08-15T14:46:38Z"
       },
       "summary": {
@@ -41677,7 +41697,7 @@
         "repo_id": 100084330,
         "owner": "jeequan",
         "description": "Jeepay是一套适合互联网企业使用的开源支付系统，支持多渠道服务商和普通商户模式。已对接微信支付，支付宝，云闪付官方接口，支持聚合码支付。",
-        "stars": 6725,
+        "stars": 6737,
         "language": "Java",
         "url": "https://github.com/jeequan/jeepay",
         "homepage": "https://www.jeequan.com",
@@ -41687,7 +41707,7 @@
         ],
         "created_at": "2017-08-12T02:40:32Z",
         "pushed_at": "2026-11-13T00:23:59Z",
-        "updated_at": "2026-12-21T16:31:35Z",
+        "updated_at": "2026-12-22T20:38:19Z",
         "starred_at": "2024-08-18T15:03:14Z"
       },
       "summary": {
@@ -41714,7 +41734,7 @@
         "repo_id": 599320067,
         "owner": "langflow-ai",
         "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-        "stars": 157417,
+        "stars": 157440,
         "language": "Python",
         "url": "https://github.com/langflow-ai/langflow",
         "homepage": "http://www.langflow.org",
@@ -41727,8 +41747,8 @@
           "react-flow"
         ],
         "created_at": "2023-02-08T22:28:03Z",
-        "pushed_at": "2026-12-22T00:22:20Z",
-        "updated_at": "2026-12-22T00:36:53Z",
+        "pushed_at": "2026-12-22T23:17:37Z",
+        "updated_at": "2026-12-22T22:34:03Z",
         "starred_at": "2024-08-13T05:52:37Z"
       },
       "summary": {
@@ -41801,7 +41821,7 @@
         "repo_id": 638629097,
         "owner": "Aider-AI",
         "description": "aider is AI pair programming in your terminal",
-        "stars": 50562,
+        "stars": 50564,
         "language": "Python",
         "url": "https://github.com/Aider-AI/aider",
         "homepage": "https://aider.chat/",
@@ -41822,7 +41842,7 @@
         ],
         "created_at": "2023-05-09T18:57:49Z",
         "pushed_at": "2026-05-22T14:02:20Z",
-        "updated_at": "2026-12-21T19:41:32Z",
+        "updated_at": "2026-12-22T21:20:07Z",
         "starred_at": "2024-08-11T00:29:17Z"
       },
       "summary": {
@@ -41851,7 +41871,7 @@
         "repo_id": 784181462,
         "owner": "ItzCrazyKns",
         "description": "Vane is an AI-powered answering engine.",
-        "stars": 38627,
+        "stars": 38638,
         "language": "TypeScript",
         "url": "https://github.com/ItzCrazyKns/Vane",
         "homepage": "",
@@ -41873,7 +41893,7 @@
         ],
         "created_at": "2024-04-09T10:51:32Z",
         "pushed_at": "2026-12-01T18:45:16Z",
-        "updated_at": "2026-12-21T22:08:55Z",
+        "updated_at": "2026-12-22T20:46:53Z",
         "starred_at": "2024-08-10T00:48:16Z"
       },
       "summary": {
@@ -41968,7 +41988,7 @@
         "repo_id": 396569538,
         "owner": "khoj-ai",
         "description": "Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemini, deepseek, kimi)",
-        "stars": 38514,
+        "stars": 38518,
         "language": "Python",
         "url": "https://github.com/khoj-ai/khoj",
         "homepage": "https://khoj.dev",
@@ -41992,7 +42012,7 @@
         ],
         "created_at": "2021-08-16T01:48:44Z",
         "pushed_at": "2026-12-20T06:51:54Z",
-        "updated_at": "2026-12-21T23:20:23Z",
+        "updated_at": "2026-12-22T22:25:45Z",
         "starred_at": "2024-07-22T04:34:44Z"
       },
       "summary": {
@@ -42035,7 +42055,7 @@
         ],
         "created_at": "2023-03-21T21:14:33Z",
         "pushed_at": "2025-01-18T14:26:33Z",
-        "updated_at": "2026-12-21T10:49:37Z",
+        "updated_at": "2026-12-22T16:03:28Z",
         "starred_at": "2024-07-28T06:16:11Z"
       },
       "summary": {
@@ -42102,7 +42122,7 @@
         "repo_id": 436297812,
         "owner": "usememos",
         "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
-        "stars": 65234,
+        "stars": 65247,
         "language": "Go",
         "url": "https://github.com/usememos/memos",
         "homepage": "https://usememos.com",
@@ -42123,8 +42143,8 @@
           "timeline"
         ],
         "created_at": "2021-12-08T15:30:18Z",
-        "pushed_at": "2026-12-21T14:41:06Z",
-        "updated_at": "2026-12-22T00:43:56Z",
+        "pushed_at": "2026-12-22T15:39:08Z",
+        "updated_at": "2026-12-22T22:20:30Z",
         "starred_at": "2024-07-09T08:10:49Z"
       },
       "summary": {
@@ -42151,7 +42171,7 @@
         "repo_id": 290437899,
         "owner": "jeessy2",
         "description": "Simple and easy to use DDNS. Support Aliyun, Tencent Cloud, Dnspod, Cloudflare, Callback, Huawei Cloud, Baidu Cloud, Porkbun, GoDaddy, Namecheap, NameSilo...",
-        "stars": 17711,
+        "stars": 17720,
         "language": "Go",
         "url": "https://github.com/jeessy2/ddns-go",
         "homepage": "",
@@ -42166,7 +42186,7 @@
         ],
         "created_at": "2020-08-26T08:17:51Z",
         "pushed_at": "2026-12-21T08:41:51Z",
-        "updated_at": "2026-12-21T21:38:05Z",
+        "updated_at": "2026-12-22T20:19:32Z",
         "starred_at": "2024-07-08T23:40:11Z"
       },
       "summary": {
@@ -42205,7 +42225,7 @@
         ],
         "created_at": "2023-04-08T10:16:33Z",
         "pushed_at": "2026-11-24T05:12:20Z",
-        "updated_at": "2026-12-21T12:07:56Z",
+        "updated_at": "2026-12-22T19:59:30Z",
         "starred_at": "2024-06-26T14:46:51Z"
       },
       "summary": {
@@ -42348,7 +42368,7 @@
         "homepage": "",
         "topics": [],
         "created_at": "2022-12-05T11:11:09Z",
-        "pushed_at": "2026-12-21T22:34:37Z",
+        "pushed_at": "2026-12-22T04:18:22Z",
         "updated_at": "2026-11-19T01:35:13Z",
         "starred_at": "2024-05-21T08:16:24Z"
       },
@@ -42376,7 +42396,7 @@
         "repo_id": 208588442,
         "owner": "omnibrain",
         "description": "Create beautiful SVG guitar chord charts",
-        "stars": 831,
+        "stars": 832,
         "language": "TypeScript",
         "url": "https://github.com/omnibrain/svguitar",
         "homepage": "",
@@ -42389,7 +42409,7 @@
         ],
         "created_at": "2019-09-15T12:08:39Z",
         "pushed_at": "2026-12-13T19:02:52Z",
-        "updated_at": "2026-12-20T19:03:32Z",
+        "updated_at": "2026-12-22T13:33:32Z",
         "starred_at": "2024-05-21T07:48:57Z"
       },
       "summary": {
@@ -42495,7 +42515,7 @@
         "repo_id": 377496562,
         "owner": "AppFlowy-IO",
         "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
-        "stars": 80759,
+        "stars": 80793,
         "language": "Dart",
         "url": "https://github.com/AppFlowy-IO/AppFlowy",
         "homepage": "https://appflowy.com",
@@ -42515,7 +42535,7 @@
         ],
         "created_at": "2021-06-16T12:56:48Z",
         "pushed_at": "2026-12-11T08:25:22Z",
-        "updated_at": "2026-12-22T00:36:09Z",
+        "updated_at": "2026-12-22T23:09:03Z",
         "starred_at": "2024-04-27T07:56:26Z"
       },
       "summary": {
@@ -42542,7 +42562,7 @@
         "repo_id": 609416865,
         "owner": "nextai-translator",
         "description": "基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用    -    Browser extension and cross-platform desktop application for translation based on ChatGPT API.",
-        "stars": 25140,
+        "stars": 25139,
         "language": "TypeScript",
         "url": "https://github.com/nextai-translator/nextai-translator",
         "homepage": "",
@@ -42557,7 +42577,7 @@
         ],
         "created_at": "2023-03-04T05:21:09Z",
         "pushed_at": "2026-12-21T06:35:07Z",
-        "updated_at": "2026-12-21T11:29:26Z",
+        "updated_at": "2026-12-22T13:13:59Z",
         "starred_at": "2024-04-16T06:31:57Z"
       },
       "summary": {
@@ -42620,14 +42640,14 @@
         "repo_id": 137474700,
         "owner": "youngdro",
         "description": "吉他和弦推导算法",
-        "stars": 574,
+        "stars": 575,
         "language": "JavaScript",
         "url": "https://github.com/youngdro/guitarChord",
         "homepage": "",
         "topics": [],
         "created_at": "2018-06-15T10:28:37Z",
         "pushed_at": "2018-07-07T14:16:37Z",
-        "updated_at": "2026-12-20T04:49:21Z",
+        "updated_at": "2026-12-22T13:31:54Z",
         "starred_at": "2024-05-18T02:11:27Z"
       },
       "summary": {
@@ -42654,7 +42674,7 @@
         "repo_id": 621575252,
         "owner": "logancyang",
         "description": "Run agents in Obsidian - OpenCode, Codex, Claude Code etc.",
-        "stars": 8142,
+        "stars": 8149,
         "language": "TypeScript",
         "url": "https://github.com/logancyang/obsidian-copilot",
         "homepage": "https://www.obsidiancopilot.com",
@@ -42666,8 +42686,8 @@
           "obsidian-plugin"
         ],
         "created_at": "2023-03-31T00:15:29Z",
-        "pushed_at": "2026-12-21T16:13:18Z",
-        "updated_at": "2026-12-21T13:00:24Z",
+        "pushed_at": "2026-12-22T23:04:04Z",
+        "updated_at": "2026-12-22T21:27:10Z",
         "starred_at": "2024-04-15T06:20:08Z"
       },
       "summary": {
@@ -42742,14 +42762,14 @@
         "repo_id": 814715,
         "owner": "0xfe",
         "description": "A JavaScript library for rendering music notation and guitar tablature.",
-        "stars": 4407,
+        "stars": 4408,
         "language": "TypeScript",
         "url": "https://github.com/0xfe/vexflow",
         "homepage": "http://www.vexflow.com",
         "topics": [],
         "created_at": "2010-08-03T14:47:36Z",
         "pushed_at": "2025-03-05T22:49:21Z",
-        "updated_at": "2026-12-20T09:06:02Z",
+        "updated_at": "2026-12-22T13:31:58Z",
         "starred_at": "2024-05-21T07:43:34Z"
       },
       "summary": {
@@ -42778,7 +42798,7 @@
         "repo_id": 766341786,
         "owner": "HeyPuter",
         "description": "🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.",
-        "stars": 44406,
+        "stars": 44409,
         "language": "TypeScript",
         "url": "https://github.com/HeyPuter/puter",
         "homepage": "https://puter.com",
@@ -42805,8 +42825,8 @@
           "webtop"
         ],
         "created_at": "2024-03-03T01:44:32Z",
-        "pushed_at": "2026-12-22T00:10:46Z",
-        "updated_at": "2026-12-21T20:27:28Z",
+        "pushed_at": "2026-12-22T22:35:27Z",
+        "updated_at": "2026-12-22T22:35:34Z",
         "starred_at": "2024-03-06T23:45:18Z"
       },
       "summary": {
@@ -42958,7 +42978,7 @@
         "repo_id": 471021194,
         "owner": "twibiral",
         "description": "Obsidian Plugin to execute code in a note.",
-        "stars": 1536,
+        "stars": 1535,
         "language": "TypeScript",
         "url": "https://github.com/twibiral/obsidian-execute-code",
         "homepage": "",
@@ -42973,7 +42993,7 @@
         ],
         "created_at": "2022-03-17T14:21:27Z",
         "pushed_at": "2025-08-02T15:54:26Z",
-        "updated_at": "2026-12-17T21:17:03Z",
+        "updated_at": "2026-12-22T16:03:57Z",
         "starred_at": "2024-03-02T10:57:33Z"
       },
       "summary": {
@@ -43000,7 +43020,7 @@
         "repo_id": 723894467,
         "owner": "reorproject",
         "description": "Private & local AI personal knowledge management app for high entropy people.",
-        "stars": 8521,
+        "stars": 8523,
         "language": "JavaScript",
         "url": "https://github.com/reorproject/reor",
         "homepage": "https://reorproject.org",
@@ -43020,7 +43040,7 @@
         ],
         "created_at": "2023-11-27T01:30:44Z",
         "pushed_at": "2025-05-13T21:28:59Z",
-        "updated_at": "2026-12-21T12:57:52Z",
+        "updated_at": "2026-12-22T18:47:31Z",
         "starred_at": "2024-02-26T05:14:34Z"
       },
       "summary": {
@@ -43081,14 +43101,14 @@
         "repo_id": 698029053,
         "owner": "spdustin",
         "description": "🚀🧠💬 Supercharged Custom Instructions for ChatGPT (non-coding) and ChatGPT Advanced Data Analysis (coding). ",
-        "stars": 6627,
+        "stars": 6624,
         "language": "JavaScript",
         "url": "https://github.com/spdustin/ChatGPT-AutoExpert",
         "homepage": "",
         "topics": [],
         "created_at": "2023-09-29T01:48:59Z",
         "pushed_at": "2024-01-17T06:03:40Z",
-        "updated_at": "2026-12-18T13:53:55Z",
+        "updated_at": "2026-12-22T16:13:19Z",
         "starred_at": "2024-02-24T04:40:43Z"
       },
       "summary": {
@@ -43117,14 +43137,14 @@
         "repo_id": 50182994,
         "owner": "googlecodelabs",
         "description": "Codelabs management & hosting tools",
-        "stars": 4930,
+        "stars": 4932,
         "language": "Go",
         "url": "https://github.com/googlecodelabs/tools",
         "homepage": "",
         "topics": [],
         "created_at": "2016-01-22T13:28:44Z",
         "pushed_at": "2025-07-18T17:35:26Z",
-        "updated_at": "2026-12-21T17:35:28Z",
+        "updated_at": "2026-12-22T22:49:15Z",
         "starred_at": "2024-02-22T13:29:35Z"
       },
       "summary": {
@@ -43151,7 +43171,7 @@
         "repo_id": 727213319,
         "owner": "lizongying",
         "description": "我的电视 电视直播软件，安装即可使用",
-        "stars": 31947,
+        "stars": 31948,
         "language": "C",
         "url": "https://github.com/lizongying/my-tv",
         "homepage": "https://lyrics.run/my-tv.html",
@@ -43163,7 +43183,7 @@
         ],
         "created_at": "2023-12-04T12:18:39Z",
         "pushed_at": "2024-06-20T06:21:11Z",
-        "updated_at": "2026-12-21T14:45:04Z",
+        "updated_at": "2026-12-22T16:05:24Z",
         "starred_at": "2024-02-07T15:28:46Z"
       },
       "summary": {
@@ -43338,14 +43358,14 @@
         "repo_id": 519279366,
         "owner": "Dong-learn9",
         "description": "TVBox自用接口",
-        "stars": 1565,
+        "stars": 1566,
         "language": "Python",
         "url": "https://github.com/Dong-learn9/TVBox-zyjk",
         "homepage": "",
         "topics": [],
         "created_at": "2022-07-29T16:24:38Z",
         "pushed_at": "2025-01-12T05:16:04Z",
-        "updated_at": "2026-12-18T15:07:35Z",
+        "updated_at": "2026-12-22T08:12:11Z",
         "starred_at": "2024-02-07T00:54:15Z"
       },
       "summary": {
@@ -43372,14 +43392,14 @@
         "repo_id": 153903005,
         "owner": "haishanh",
         "description": "Yet Another Clash Dashboard",
-        "stars": 4828,
+        "stars": 4827,
         "language": "TypeScript",
         "url": "https://github.com/haishanh/yacd",
         "homepage": "http://yacd.haishan.me",
         "topics": [],
         "created_at": "2018-10-20T12:24:14Z",
         "pushed_at": "2024-02-08T19:21:29Z",
-        "updated_at": "2026-12-20T09:03:21Z",
+        "updated_at": "2026-12-22T06:36:31Z",
         "starred_at": "2024-02-07T01:32:17Z"
       },
       "summary": {
@@ -43406,14 +43426,14 @@
         "repo_id": 175856326,
         "owner": "ZuodaoTech",
         "description": "人人都能用英语",
-        "stars": 40180,
+        "stars": 40233,
         "language": "TypeScript",
         "url": "https://github.com/ZuodaoTech/everyone-can-use-english",
         "homepage": "https://1000h.org",
         "topics": [],
         "created_at": "2019-03-15T16:33:53Z",
         "pushed_at": "2026-06-29T09:40:15Z",
-        "updated_at": "2026-12-22T00:34:09Z",
+        "updated_at": "2026-12-22T18:11:37Z",
         "starred_at": "2024-01-17T08:32:38Z"
       },
       "summary": {
@@ -43495,7 +43515,7 @@
         "repo_id": 705574656,
         "owner": "lencx",
         "description": "🚀 Less chaos. More flow.",
-        "stars": 9089,
+        "stars": 9090,
         "language": "TypeScript",
         "url": "https://github.com/lencx/Noi",
         "homepage": "https://noib.app",
@@ -43519,7 +43539,7 @@
         ],
         "created_at": "2023-10-16T09:27:58Z",
         "pushed_at": "2026-08-21T16:42:55Z",
-        "updated_at": "2026-12-21T12:57:05Z",
+        "updated_at": "2026-12-22T06:50:50Z",
         "starred_at": "2024-02-04T04:18:51Z"
       },
       "summary": {
@@ -43662,7 +43682,7 @@
         "repo_id": 673881338,
         "owner": "qiye45",
         "description": "微信公众号文章批量下载工具，支持评论、合集下载，支持保存html/mhtml/md/pdf/docx/csv文件，保存文章内图片、视频、音频文件，支持MCP/Skill调用",
-        "stars": 10312,
+        "stars": 10318,
         "language": "HTML",
         "url": "https://github.com/qiye45/wechatDownload",
         "homepage": "https://changfengbox.top/wechat",
@@ -43673,7 +43693,7 @@
         ],
         "created_at": "2023-08-02T16:27:09Z",
         "pushed_at": "2026-11-01T15:29:15Z",
-        "updated_at": "2026-12-21T14:49:50Z",
+        "updated_at": "2026-12-22T12:19:13Z",
         "starred_at": "2024-01-11T07:52:43Z"
       },
       "summary": {
@@ -43700,7 +43720,7 @@
         "repo_id": 206707837,
         "owner": "DeppWang",
         "description": "📝 一个一键导出 / 备份「有道云笔记」所有笔记的 Python 脚本。 A Python script to export/backup all the notes of the \"Youdao Note\".",
-        "stars": 1871,
+        "stars": 1872,
         "language": "Python",
         "url": "https://github.com/DeppWang/youdaonote-pull",
         "homepage": "",
@@ -43709,7 +43729,7 @@
         ],
         "created_at": "2019-09-06T03:46:48Z",
         "pushed_at": "2026-12-01T01:11:00Z",
-        "updated_at": "2026-12-11T15:54:00Z",
+        "updated_at": "2026-12-22T07:16:39Z",
         "starred_at": "2024-01-11T06:39:54Z"
       },
       "summary": {
@@ -43806,14 +43826,14 @@
         "repo_id": 738424340,
         "owner": "malinkang",
         "description": "",
-        "stars": 3413,
+        "stars": 3412,
         "language": "Python",
         "url": "https://github.com/malinkang/weread2notion-pro",
         "homepage": "",
         "topics": [],
         "created_at": "2024-01-03T07:40:50Z",
         "pushed_at": "2025-07-24T06:09:10Z",
-        "updated_at": "2026-12-20T09:41:06Z",
+        "updated_at": "2026-12-22T08:28:16Z",
         "starred_at": "2024-01-03T07:58:31Z"
       },
       "summary": {
@@ -43874,7 +43894,7 @@
         "repo_id": 27751545,
         "owner": "larryli",
         "description": "PuTTY 中文版，原 http://code.google.com/p/puttycn 项目。",
-        "stars": 1629,
+        "stars": 1630,
         "language": "C",
         "url": "https://github.com/larryli/PuTTY",
         "homepage": "",
@@ -43884,7 +43904,7 @@
         ],
         "created_at": "2014-12-09T05:42:56Z",
         "pushed_at": "2026-10-21T12:18:12Z",
-        "updated_at": "2026-12-21T02:34:13Z",
+        "updated_at": "2026-12-22T09:01:44Z",
         "starred_at": "2023-12-19T14:45:34Z"
       },
       "summary": {
@@ -43917,7 +43937,7 @@
         "homepage": "https://yfamilys.com/surge",
         "topics": [],
         "created_at": "2022-09-04T03:38:20Z",
-        "pushed_at": "2026-12-22T00:33:06Z",
+        "pushed_at": "2026-12-22T22:33:04Z",
         "updated_at": "2026-12-17T07:50:48Z",
         "starred_at": "2024-01-10T12:57:15Z"
       },
@@ -43945,7 +43965,7 @@
         "repo_id": 643445235,
         "owner": "lobehub",
         "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
-        "stars": 86816,
+        "stars": 86856,
         "language": "TypeScript",
         "url": "https://github.com/lobehub/lobehub",
         "homepage": "https://lobehub.com",
@@ -43962,8 +43982,8 @@
           "task-management"
         ],
         "created_at": "2023-05-21T07:19:12Z",
-        "pushed_at": "2026-12-22T00:40:13Z",
-        "updated_at": "2026-12-22T00:14:52Z",
+        "pushed_at": "2026-12-22T23:15:37Z",
+        "updated_at": "2026-12-22T23:00:13Z",
         "starred_at": "2023-12-13T15:15:40Z"
       },
       "summary": {
@@ -44223,14 +44243,14 @@
         "repo_id": 726320781,
         "owner": "Supprise0901",
         "description": "直播源检索、测速、优选",
-        "stars": 1075,
+        "stars": 1077,
         "language": "Python",
         "url": "https://github.com/Supprise0901/TVBox_live",
         "homepage": "https://ghfast.top/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
         "topics": [],
         "created_at": "2023-12-02T03:26:07Z",
-        "pushed_at": "2026-12-22T00:04:45Z",
-        "updated_at": "2026-12-19T19:32:29Z",
+        "pushed_at": "2026-12-22T23:04:45Z",
+        "updated_at": "2026-12-22T11:50:15Z",
         "starred_at": "2023-12-10T12:48:38Z"
       },
       "summary": {
@@ -44291,14 +44311,14 @@
         "repo_id": 679152154,
         "owner": "CandyMuj",
         "description": "各类资源软件所需的接口，一些资源接口，接口收集    已有：TVBox接口 Legado阅读3.x书源",
-        "stars": 313,
+        "stars": 314,
         "language": "JavaScript",
         "url": "https://github.com/CandyMuj/ResourceInterface",
         "homepage": "https://tv.520993.xyz/candymuj.json",
         "topics": [],
         "created_at": "2023-08-16T07:58:19Z",
         "pushed_at": "2026-11-16T10:09:05Z",
-        "updated_at": "2026-12-18T23:25:57Z",
+        "updated_at": "2026-12-22T13:38:22Z",
         "starred_at": "2023-12-10T07:47:15Z"
       },
       "summary": {
@@ -44325,7 +44345,7 @@
         "repo_id": 120156076,
         "owner": "cloudreve",
         "description": "🌩 Self-hosted file management and sharing system, supports multiple storage providers",
-        "stars": 29097,
+        "stars": 29101,
         "language": "Go",
         "url": "https://github.com/cloudreve/cloudreve",
         "homepage": "https://cloudreve.org",
@@ -44340,7 +44360,7 @@
         ],
         "created_at": "2018-02-04T04:56:38Z",
         "pushed_at": "2026-12-11T02:49:41Z",
-        "updated_at": "2026-12-21T20:12:51Z",
+        "updated_at": "2026-12-22T18:49:37Z",
         "starred_at": "2023-12-08T08:57:04Z"
       },
       "summary": {
@@ -44401,7 +44421,7 @@
         "repo_id": 375741607,
         "owner": "wanglin2",
         "description": "SimpleMindMap（思绪思维导图）：一个强大的思维导图。A powerful mind map.",
-        "stars": 13302,
+        "stars": 13312,
         "language": "JavaScript",
         "url": "https://github.com/wanglin2/mind-map",
         "homepage": "https://sxmind.cn",
@@ -44417,7 +44437,7 @@
         ],
         "created_at": "2021-06-10T15:17:16Z",
         "pushed_at": "2026-11-25T11:42:29Z",
-        "updated_at": "2026-12-21T17:04:12Z",
+        "updated_at": "2026-12-22T14:08:30Z",
         "starred_at": "2023-12-08T06:54:57Z"
       },
       "summary": {
@@ -44480,7 +44500,7 @@
         "repo_id": 712897010,
         "owner": "LouisShark",
         "description": "A collection of GPT system prompts and various prompt injection/leaking knowledge.",
-        "stars": 10896,
+        "stars": 10895,
         "language": "HTML",
         "url": "https://github.com/LouisShark/chatgpt_system_prompt",
         "homepage": "",
@@ -44491,7 +44511,7 @@
         ],
         "created_at": "2023-11-01T12:35:05Z",
         "pushed_at": "2026-11-09T12:49:08Z",
-        "updated_at": "2026-12-21T09:50:05Z",
+        "updated_at": "2026-12-22T21:22:01Z",
         "starred_at": "2023-12-01T06:05:15Z"
       },
       "summary": {
@@ -44576,7 +44596,7 @@
         "repo_id": 718379614,
         "owner": "BuilderIO",
         "description": "Crawl a site to generate knowledge files to create your own custom GPT from a URL",
-        "stars": 22408,
+        "stars": 22407,
         "language": "TypeScript",
         "url": "https://github.com/BuilderIO/gpt-crawler",
         "homepage": "https://www.builder.io/blog/custom-gpt",
@@ -44585,7 +44605,7 @@
         ],
         "created_at": "2023-11-14T00:31:11Z",
         "pushed_at": "2025-07-07T15:35:16Z",
-        "updated_at": "2026-12-21T20:27:07Z",
+        "updated_at": "2026-12-22T09:03:00Z",
         "starred_at": "2023-11-20T13:58:20Z"
       },
       "summary": {
@@ -44665,7 +44685,7 @@
         ],
         "created_at": "2023-08-16T11:56:07Z",
         "pushed_at": "2026-06-18T18:38:25Z",
-        "updated_at": "2026-12-21T19:14:25Z",
+        "updated_at": "2026-12-22T11:42:48Z",
         "starred_at": "2023-11-20T18:06:35Z"
       },
       "summary": {
@@ -44692,7 +44712,7 @@
         "repo_id": 680120071,
         "owner": "microsoft",
         "description": "A programming framework for agentic AI",
-        "stars": 62014,
+        "stars": 62047,
         "language": "Python",
         "url": "https://github.com/microsoft/autogen",
         "homepage": "https://microsoft.github.io/autogen/",
@@ -44710,7 +44730,7 @@
         ],
         "created_at": "2023-08-18T11:43:45Z",
         "pushed_at": "2026-11-12T10:19:36Z",
-        "updated_at": "2026-12-22T00:25:45Z",
+        "updated_at": "2026-12-22T17:22:09Z",
         "starred_at": "2023-11-19T13:35:43Z"
       },
       "summary": {
@@ -44823,7 +44843,7 @@
         ],
         "created_at": "2022-09-10T12:11:57Z",
         "pushed_at": "2024-12-15T06:51:50Z",
-        "updated_at": "2026-12-21T14:44:35Z",
+        "updated_at": "2026-12-22T09:41:47Z",
         "starred_at": "2023-11-17T14:34:22Z"
       },
       "summary": {
@@ -45026,7 +45046,7 @@
         "repo_id": 606031950,
         "owner": "rockbenben",
         "description": "Stop writing prompts from scratch — find, customize and reuse prompts for ChatGPT, Claude, Gemini and Cursor. ｜ 别再从头写提示词，现成的拿来就用，好用的收进自己的提示词库。",
-        "stars": 9062,
+        "stars": 9067,
         "language": "TypeScript",
         "url": "https://github.com/rockbenben/ChatGPT-Shortcut",
         "homepage": "https://www.aishort.top/en",
@@ -45054,7 +45074,7 @@
         ],
         "created_at": "2023-02-24T12:53:49Z",
         "pushed_at": "2026-12-17T23:24:08Z",
-        "updated_at": "2026-12-21T15:28:55Z",
+        "updated_at": "2026-12-22T21:10:47Z",
         "starred_at": "2023-11-10T06:11:33Z"
       },
       "summary": {
@@ -45509,7 +45529,7 @@
         "topics": [],
         "created_at": "2026-04-05T05:27:07Z",
         "pushed_at": "2026-11-20T01:43:44Z",
-        "updated_at": "2026-12-19T04:32:27Z",
+        "updated_at": "2026-12-22T08:41:08Z",
         "starred_at": "2026-04-07T04:24:45Z"
       },
       "summary": {
@@ -45572,14 +45592,14 @@
         "repo_id": 1138242571,
         "owner": "assast",
         "description": "outlookEmail 支持 Outlook/Hotmail、Gmail、QQ、163、126、Yahoo、阿里邮箱以及自定义 IMAP 邮箱，同时集成 GPTMail、DuckMail、Cloudflare Temp Email 多提供商临时邮箱能力",
-        "stars": 1928,
+        "stars": 1931,
         "language": "Python",
         "url": "https://github.com/assast/outlookEmail",
         "homepage": "",
         "topics": [],
         "created_at": "2026-01-20T12:25:33Z",
         "pushed_at": "2026-12-20T15:16:07Z",
-        "updated_at": "2026-12-19T13:10:43Z",
+        "updated_at": "2026-12-22T13:05:04Z",
         "starred_at": "2026-04-09T06:10:44Z"
       },
       "summary": {
@@ -45606,7 +45626,7 @@
         "repo_id": 1176129893,
         "owner": "tanweai",
         "description": "你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。  一个agent使用的高能动性的skill。  Your AI has been placed on a PIP. 30 days to show improvement. | Lead: Minwei Wang (https://www.minwei.wang · ORCID: 0009-0002-7976-4689 · DOI: 10.5281/zenodo.24156132)",
-        "stars": 20025,
+        "stars": 20022,
         "language": "Python",
         "url": "https://github.com/tanweai/pua",
         "homepage": "https://openpua.ai/",
@@ -45618,7 +45638,7 @@
         ],
         "created_at": "2026-03-08T16:55:16Z",
         "pushed_at": "2026-09-09T10:28:14Z",
-        "updated_at": "2026-12-21T20:56:26Z",
+        "updated_at": "2026-12-22T13:53:23Z",
         "starred_at": "2026-04-09T09:26:36Z"
       },
       "summary": {
@@ -45647,7 +45667,7 @@
         "repo_id": 1201947430,
         "owner": "alchaincyf",
         "description": "张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。",
-        "stars": 10924,
+        "stars": 10928,
         "language": "N/A",
         "url": "https://github.com/alchaincyf/zhangxuefeng-skill",
         "homepage": "",
@@ -45674,8 +45694,8 @@
           "skills"
         ],
         "created_at": "2026-04-05T11:37:18Z",
-        "pushed_at": "2026-10-13T06:56:37Z",
-        "updated_at": "2026-12-21T10:34:10Z",
+        "pushed_at": "2026-12-22T09:36:10Z",
+        "updated_at": "2026-12-22T13:46:13Z",
         "starred_at": "2026-04-09T07:10:50Z"
       },
       "summary": {
@@ -45702,7 +45722,7 @@
         "repo_id": 1201730379,
         "owner": "alchaincyf",
         "description": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
-        "stars": 40960,
+        "stars": 41014,
         "language": "Python",
         "url": "https://github.com/alchaincyf/nuwa-skill",
         "homepage": "https://www.huasheng.ai/skills/nuwa-skill/",
@@ -45729,8 +45749,8 @@
           "skills"
         ],
         "created_at": "2026-04-05T04:33:04Z",
-        "pushed_at": "2026-12-21T09:04:39Z",
-        "updated_at": "2026-12-22T00:25:45Z",
+        "pushed_at": "2026-12-22T09:36:01Z",
+        "updated_at": "2026-12-22T20:57:46Z",
         "starred_at": "2026-04-09T07:12:45Z"
       },
       "summary": {
@@ -45823,7 +45843,7 @@
         "repo_id": 1180745961,
         "owner": "JCodesMore",
         "description": "Clone any website with one command using AI coding agents",
-        "stars": 41389,
+        "stars": 41414,
         "language": "TypeScript",
         "url": "https://github.com/JCodesMore/ai-website-cloner-template",
         "homepage": "https://dsc.gg/jcodesmore",
@@ -45849,8 +45869,8 @@
           "website-clone"
         ],
         "created_at": "2026-03-13T11:14:39Z",
-        "pushed_at": "2026-12-21T07:28:24Z",
-        "updated_at": "2026-12-21T23:53:25Z",
+        "pushed_at": "2026-12-22T07:25:50Z",
+        "updated_at": "2026-12-22T22:52:45Z",
         "starred_at": "2026-04-13T16:34:41Z"
       },
       "summary": {
@@ -45983,7 +46003,7 @@
         "repo_id": 1174957711,
         "owner": "iLearn-Lab",
         "description": "Dynamic-memory-first collaborative AI framework for long-form story generation, chapter planning, and coherent narrative writing",
-        "stars": 380,
+        "stars": 381,
         "language": "Python",
         "url": "https://github.com/iLearn-Lab/NovelClaw",
         "homepage": "https://hitsz-ds.github.io/CoLong-Idea-Studio/",
@@ -46006,7 +46026,7 @@
         ],
         "created_at": "2026-03-07T03:21:39Z",
         "pushed_at": "2026-10-12T09:37:45Z",
-        "updated_at": "2026-12-19T18:19:17Z",
+        "updated_at": "2026-12-22T07:45:44Z",
         "starred_at": "2026-04-20T15:08:20Z"
       },
       "summary": {
@@ -46069,7 +46089,7 @@
         "repo_id": 1214028719,
         "owner": "OpenCoworkAI",
         "description": "Open-source Claude Design alternative. One-click import your Claude Code / Codex API key. Prompt → prototype / slides / PDF. Multi-model (Claude, GPT, Gemini, Kimi, GLM, Ollama). BYOK, local-first, MIT.",
-        "stars": 8367,
+        "stars": 8370,
         "language": "TypeScript",
         "url": "https://github.com/OpenCoworkAI/open-codesign",
         "homepage": "https://opencoworkai.github.io/open-codesign/",
@@ -46097,7 +46117,7 @@
         ],
         "created_at": "2026-04-18T03:14:33Z",
         "pushed_at": "2026-12-19T19:24:02Z",
-        "updated_at": "2026-12-21T10:59:21Z",
+        "updated_at": "2026-12-22T22:52:07Z",
         "starred_at": "2026-04-23T03:51:58Z"
       },
       "summary": {
@@ -46158,7 +46178,7 @@
         "repo_id": 1215153409,
         "owner": "basketikun",
         "description": "ChatGPT 官网接口纯协议逆向实现，Go 语言编写，高并发、低内存、高性能。指纹级请求还原，支持 GPT-Image-2.6 生图/改图、GIF 动图、文本模型与语音合成/转写，兼容 OpenAI 接口协议，在线批量生图，号池管理，支持导入 CPA、sub2api 号池，可接入 Cherry Studio、New API 等软件",
-        "stars": 7178,
+        "stars": 7189,
         "language": "Go",
         "url": "https://github.com/basketikun/chatgpt2api",
         "homepage": "https://linux.do",
@@ -46171,7 +46191,7 @@
         ],
         "created_at": "2026-04-19T14:53:01Z",
         "pushed_at": "2026-12-20T01:52:32Z",
-        "updated_at": "2026-12-21T15:26:51Z",
+        "updated_at": "2026-12-22T20:48:20Z",
         "starred_at": "2026-04-25T07:45:52Z"
       },
       "summary": {
@@ -46200,14 +46220,14 @@
         "repo_id": 1220137367,
         "owner": "ZRainbow1275",
         "description": "更好的Autoteam，实现前端到后端全方位的加强，同时可以批量获取免费号",
-        "stars": 381,
+        "stars": 382,
         "language": "Python",
         "url": "https://github.com/ZRainbow1275/AutoTeam-F",
         "homepage": "",
         "topics": [],
         "created_at": "2026-04-24T15:28:23Z",
         "pushed_at": "2026-11-26T13:16:14Z",
-        "updated_at": "2026-12-20T07:47:47Z",
+        "updated_at": "2026-12-22T02:28:40Z",
         "starred_at": "2026-04-25T02:04:24Z"
       },
       "summary": {
@@ -46312,7 +46332,7 @@
         "repo_id": 314731715,
         "owner": "asbplayer",
         "description": "Browser-based media player and Chrome extension for subtitle sentence mining",
-        "stars": 1568,
+        "stars": 1570,
         "language": "TypeScript",
         "url": "https://github.com/asbplayer/asbplayer",
         "homepage": "https://docs.asbplayer.dev",
@@ -46321,8 +46341,8 @@
           "language-learning"
         ],
         "created_at": "2020-11-21T04:24:02Z",
-        "pushed_at": "2026-12-21T12:42:24Z",
-        "updated_at": "2026-12-21T22:14:59Z",
+        "pushed_at": "2026-12-22T22:14:41Z",
+        "updated_at": "2026-12-22T11:03:04Z",
         "starred_at": "2024-10-30T06:27:58Z"
       },
       "summary": {
@@ -46393,7 +46413,7 @@
         "repo_id": 831066597,
         "owner": "MarSeventh",
         "description": "🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.",
-        "stars": 7086,
+        "stars": 7088,
         "language": "JavaScript",
         "url": "https://github.com/MarSeventh/CloudFlare-ImgBed",
         "homepage": "https://cfbed.sanyue.de",
@@ -46414,8 +46434,8 @@
           "uploader"
         ],
         "created_at": "2024-07-19T15:24:19Z",
-        "pushed_at": "2026-12-11T09:35:25Z",
-        "updated_at": "2026-12-21T17:42:59Z",
+        "pushed_at": "2026-12-22T16:13:06Z",
+        "updated_at": "2026-12-22T17:40:43Z",
         "starred_at": "2026-04-29T12:39:52Z"
       },
       "summary": {
@@ -46442,7 +46462,7 @@
         "repo_id": 967738751,
         "owner": "mengxi-ream",
         "description": "🐸 Read Frog - Open-source AI language learning & flashcards, an Immersive Translate alternative | 🐸 陪读蛙 - 开源 AI 语言学习与闪词卡，沉浸式翻译替代",
-        "stars": 10765,
+        "stars": 10776,
         "language": "TypeScript",
         "url": "https://github.com/mengxi-ream/read-frog",
         "homepage": "https://www.readfrog.app",
@@ -46469,8 +46489,8 @@
           "youtube-subtitles"
         ],
         "created_at": "2025-04-16T23:32:59Z",
-        "pushed_at": "2026-12-21T14:17:47Z",
-        "updated_at": "2026-12-21T23:31:14Z",
+        "pushed_at": "2026-12-22T21:17:58Z",
+        "updated_at": "2026-12-22T17:02:04Z",
         "starred_at": "2026-04-29T13:43:02Z"
       },
       "summary": {
@@ -46535,7 +46555,7 @@
         "repo_id": 949254979,
         "owner": "lingkuma",
         "description": "Lingkuma - An open-source alternative to LingQ for learning any language on the web",
-        "stars": 131,
+        "stars": 132,
         "language": "JavaScript",
         "url": "https://github.com/lingkuma/LingKuma",
         "homepage": "https://lingkuma.org",
@@ -46546,7 +46566,7 @@
         ],
         "created_at": "2025-03-16T02:52:59Z",
         "pushed_at": "2026-12-20T09:54:55Z",
-        "updated_at": "2026-12-16T07:24:11Z",
+        "updated_at": "2026-12-22T13:03:25Z",
         "starred_at": "2026-04-29T16:12:31Z"
       },
       "summary": {
@@ -46607,14 +46627,14 @@
         "repo_id": 1224469725,
         "owner": "Fokkyp",
         "description": "中国软件著作权申请材料 生成器 Skills，本 Skills 通过阅读本地项目，自动生成全套 .docx 软著申请材料，全开源，无须再付费购买任何软著申请服务",
-        "stars": 6815,
+        "stars": 6831,
         "language": "Python",
         "url": "https://github.com/Fokkyp/SoftwareCopyright-Skill",
         "homepage": "",
         "topics": [],
         "created_at": "2026-04-29T10:07:08Z",
         "pushed_at": "2026-12-03T03:36:24Z",
-        "updated_at": "2026-12-21T16:04:06Z",
+        "updated_at": "2026-12-22T15:02:01Z",
         "starred_at": "2026-04-30T09:40:53Z"
       },
       "summary": {
@@ -46683,7 +46703,7 @@
         "repo_id": 1167313523,
         "owner": "xiaoY233",
         "description": "Chat2API enables zero-cost access to leading AI models by leveraging official web UIs. It supports providers such as DeepSeek, GLM, Kimi, MiniMax, Qwen, and Z.ai, and seamlessly integrates with tools like openlcaw, Cline, and Roo-Code.",
-        "stars": 1772,
+        "stars": 1774,
         "language": "TypeScript",
         "url": "https://github.com/xiaoY233/Chat2API",
         "homepage": "https://chat2api-doc.vercel.app/",
@@ -46698,7 +46718,7 @@
         ],
         "created_at": "2026-02-26T06:50:21Z",
         "pushed_at": "2026-05-28T05:35:43Z",
-        "updated_at": "2026-12-21T11:08:35Z",
+        "updated_at": "2026-12-22T08:34:50Z",
         "starred_at": "2026-05-01T11:45:51Z"
       },
       "summary": {
@@ -46759,7 +46779,7 @@
         "repo_id": 1139782619,
         "owner": "waooAI",
         "description": "首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film & video production. From shorts to live-action with Hollywood-standard workflows.",
-        "stars": 15126,
+        "stars": 15128,
         "language": "TypeScript",
         "url": "https://github.com/waooAI/waoowaoo",
         "homepage": "",
@@ -46775,7 +46795,7 @@
         ],
         "created_at": "2026-01-22T12:09:36Z",
         "pushed_at": "2026-09-21T10:39:25Z",
-        "updated_at": "2026-12-22T00:41:02Z",
+        "updated_at": "2026-12-22T15:37:56Z",
         "starred_at": "2026-02-27T13:30:31Z"
       },
       "summary": {
@@ -47015,7 +47035,7 @@
         "repo_id": 1083162948,
         "owner": "SeemSeam",
         "description": "Visible multi-agent CLI workspace for mixing Codex, Claude, Gemini, Kimi, Qwen, Cursor, Copilot, Pi, OpenCode, and other AI coding agents",
-        "stars": 3653,
+        "stars": 3654,
         "language": "Python",
         "url": "https://github.com/SeemSeam/claude_codex_bridge",
         "homepage": "",
@@ -47043,7 +47063,7 @@
         ],
         "created_at": "2025-10-25T13:23:08Z",
         "pushed_at": "2026-12-06T12:55:35Z",
-        "updated_at": "2026-12-22T00:28:53Z",
+        "updated_at": "2026-12-22T18:55:35Z",
         "starred_at": "2025-12-16T11:52:18Z"
       },
       "summary": {
@@ -47151,7 +47171,7 @@
         "repo_id": 131143048,
         "owner": "liuzi6612",
         "description": "发现导航，好用强大轻量级导航网站 Discover navigation, easy to use, powerful lightweight navigation website",
-        "stars": 3334,
+        "stars": 3335,
         "language": "TypeScript",
         "url": "https://github.com/liuzi6612/nav",
         "homepage": "",
@@ -47167,7 +47187,7 @@
         ],
         "created_at": "2018-04-26T11:01:40Z",
         "pushed_at": "2026-06-30T13:33:49Z",
-        "updated_at": "2026-12-21T08:54:33Z",
+        "updated_at": "2026-12-22T22:54:34Z",
         "starred_at": "2024-11-21T02:42:32Z"
       },
       "summary": {
@@ -47194,14 +47214,14 @@
         "repo_id": 1205523418,
         "owner": "QLHazyCoder",
         "description": "Chrome扩展：支持GPT（Codex） / kiro / Grok自动注册、上传",
-        "stars": 5187,
+        "stars": 5186,
         "language": "JavaScript",
         "url": "https://github.com/QLHazyCoder/FlowPilot",
         "homepage": "https://flowpilot.qlhazycoder.top",
         "topics": [],
         "created_at": "2026-04-09T03:23:02Z",
         "pushed_at": "2026-11-09T16:01:07Z",
-        "updated_at": "2026-12-20T08:08:32Z",
+        "updated_at": "2026-12-22T17:10:22Z",
         "starred_at": "2026-04-18T05:32:07Z"
       },
       "summary": {
@@ -47243,7 +47263,7 @@
           "self-hosted"
         ],
         "created_at": "2026-05-18T10:00:52Z",
-        "pushed_at": "2026-12-20T23:33:39Z",
+        "pushed_at": "2026-12-22T02:29:43Z",
         "updated_at": "2026-12-16T16:24:39Z",
         "starred_at": "2026-05-24T15:52:47Z"
       },
@@ -47436,7 +47456,7 @@
         "repo_id": 92807616,
         "owner": "byoungd",
         "description": "人生指南 人生进阶指南 韩先凯的人生进阶指南 中英双语终身学习指南：AI、真实项目与成长证据。",
-        "stars": 71614,
+        "stars": 71639,
         "language": "JavaScript",
         "url": "https://github.com/byoungd/up",
         "homepage": "https://byoungd.github.io/up/",
@@ -47451,7 +47471,7 @@
         ],
         "created_at": "2017-05-30T07:18:52Z",
         "pushed_at": "2026-12-15T12:04:12Z",
-        "updated_at": "2026-12-22T00:34:28Z",
+        "updated_at": "2026-12-22T22:20:29Z",
         "starred_at": "2026-04-24T07:48:22Z"
       },
       "summary": {
@@ -47620,14 +47640,14 @@
         "repo_id": 1137411798,
         "owner": "craft-ai-agents",
         "description": "",
-        "stars": 7360,
+        "stars": 7363,
         "language": "TypeScript",
         "url": "https://github.com/craft-ai-agents/craft-agents-oss",
         "homepage": "",
         "topics": [],
         "created_at": "2026-01-19T10:35:59Z",
         "pushed_at": "2026-12-19T08:23:39Z",
-        "updated_at": "2026-12-21T15:46:49Z",
+        "updated_at": "2026-12-22T15:37:16Z",
         "starred_at": "2026-07-13T07:40:37Z"
       },
       "summary": {
@@ -47674,14 +47694,14 @@
         "repo_id": 1137212306,
         "owner": "op7418",
         "description": "Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。",
-        "stars": 25349,
+        "stars": 25422,
         "language": "Python",
         "url": "https://github.com/op7418/Humanizer-zh",
         "homepage": "",
         "topics": [],
         "created_at": "2026-01-19T04:23:44Z",
         "pushed_at": "2026-09-23T02:24:28Z",
-        "updated_at": "2026-12-22T00:25:52Z",
+        "updated_at": "2026-12-22T21:18:34Z",
         "starred_at": "2026-07-22T15:29:05Z"
       },
       "summary": {
@@ -47734,7 +47754,7 @@
         "repo_id": 1212163658,
         "owner": "kangarooking",
         "description": "把书、长视频、播客等高价值内容蒸馏成可执行的 Agent Skills（Distill high-value content from books, long-form videos, podcasts, and more into executable Agent Skills）",
-        "stars": 13891,
+        "stars": 13904,
         "language": "Python",
         "url": "https://github.com/kangarooking/cangjie-skill",
         "homepage": "",
@@ -47750,7 +47770,7 @@
         ],
         "created_at": "2026-04-16T05:54:32Z",
         "pushed_at": "2026-12-20T04:59:46Z",
-        "updated_at": "2026-12-22T00:43:16Z",
+        "updated_at": "2026-12-22T16:52:09Z",
         "starred_at": "2026-08-03T15:43:17Z"
       },
       "summary": {
@@ -47871,7 +47891,7 @@
         "repo_id": 928318862,
         "owner": "HKUDS",
         "description": "\"AutoAgent: Fully-Automated and Zero-Code LLM Agent Framework\"",
-        "stars": 9855,
+        "stars": 9852,
         "language": "Python",
         "url": "https://github.com/HKUDS/AutoAgent",
         "homepage": "https://arxiv.org/abs/2502.05957",
@@ -47881,7 +47901,7 @@
         ],
         "created_at": "2025-02-06T12:47:15Z",
         "pushed_at": "2025-10-16T06:35:28Z",
-        "updated_at": "2026-12-21T09:12:12Z",
+        "updated_at": "2026-12-22T11:02:55Z",
         "starred_at": "2026-08-04T20:25:23Z"
       },
       "summary": {
@@ -47926,14 +47946,14 @@
         "repo_id": 1329629252,
         "owner": "SMNETSTUDIO",
         "description": "WeChat AI - 自托管微信角色扮演对话服务",
-        "stars": 2027,
+        "stars": 2032,
         "language": "TypeScript",
         "url": "https://github.com/SMNETSTUDIO/WeChat-AI",
         "homepage": "",
         "topics": [],
         "created_at": "2026-08-10T09:06:43Z",
-        "pushed_at": "2026-12-21T11:49:22Z",
-        "updated_at": "2026-12-21T16:15:28Z",
+        "pushed_at": "2026-12-22T11:37:33Z",
+        "updated_at": "2026-12-22T16:47:49Z",
         "starred_at": "2026-08-11T06:14:57Z"
       },
       "summary": {
@@ -47942,7 +47962,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-21T11:49:22Z",
+      "pushed_at": "2026-12-22T11:37:33Z",
       "updated_at": "2026-12-22"
     },
     "OWD-AI/AutoAgents": {
@@ -47978,7 +47998,7 @@
         "repo_id": 1333065091,
         "owner": "deepseek-ai",
         "description": "DeepSeek Harness: Everything is a Plugin.",
-        "stars": 298376,
+        "stars": 298824,
         "language": "TypeScript",
         "url": "https://github.com/deepseek-ai/deepseek-harness",
         "homepage": "https://deepseek.com/harness",
@@ -47990,7 +48010,7 @@
         ],
         "created_at": "2026-08-13T11:56:32Z",
         "pushed_at": "2026-12-17T11:51:47Z",
-        "updated_at": "2026-12-22T00:37:39Z",
+        "updated_at": "2026-12-22T23:14:13Z",
         "starred_at": "2026-08-14T02:02:36Z"
       },
       "summary": {
@@ -48040,7 +48060,7 @@
         "repo_id": 1195828337,
         "owner": "titanwings",
         "description": "Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）.",
-        "stars": 27301,
+        "stars": 27311,
         "language": "Python",
         "url": "https://github.com/titanwings/distilly",
         "homepage": "",
@@ -48067,7 +48087,7 @@
         ],
         "created_at": "2026-03-30T05:22:23Z",
         "pushed_at": "2026-10-13T05:57:17Z",
-        "updated_at": "2026-12-21T23:42:32Z",
+        "updated_at": "2026-12-22T21:43:03Z",
         "starred_at": "2026-03-31T07:42:10Z"
       },
       "summary": {
@@ -48086,7 +48106,7 @@
         "repo_id": 1331636953,
         "owner": "zhu1090093659",
         "description": "DeepSeek Harness (DSH) Web 插件聚合生态 · 万物皆插件，通过创意工坊分发｜｜DeepSeek Harness (DSH) Web Plugin Aggregation Ecosystem · Everything is a plugin, distributed via the Creative Workshop",
-        "stars": 10868,
+        "stars": 10874,
         "language": "TypeScript",
         "url": "https://github.com/zhu1090093659/dsh-web",
         "homepage": "https://dsh-market.com",
@@ -48099,8 +48119,8 @@
           "dsh-web-ui"
         ],
         "created_at": "2026-08-12T05:15:20Z",
-        "pushed_at": "2026-12-21T17:42:31Z",
-        "updated_at": "2026-12-21T23:57:35Z",
+        "pushed_at": "2026-12-22T16:02:05Z",
+        "updated_at": "2026-12-22T13:15:07Z",
         "starred_at": "2026-08-14T02:09:29Z"
       },
       "summary": {
@@ -48109,7 +48129,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-21T17:42:31Z",
+      "pushed_at": "2026-12-22T16:02:05Z",
       "updated_at": "2026-12-22"
     },
     "ouomj/my_tvbox": {
@@ -48145,7 +48165,7 @@
         "repo_id": 1132664039,
         "owner": "felinics",
         "description": "✨ The open-source multi-agent platform. Every agent gets its own computer, desktop, network, and long-term memory.  You can bring your own key, or host your coding agent like Claude Code, Codex and so on.",
-        "stars": 2851,
+        "stars": 2855,
         "language": "Go",
         "url": "https://github.com/felinics/Memoh",
         "homepage": "https://memoh.ai",
@@ -48157,8 +48177,8 @@
           "personal-assistant"
         ],
         "created_at": "2026-01-12T09:27:39Z",
-        "pushed_at": "2026-12-21T18:35:41Z",
-        "updated_at": "2026-12-21T20:58:53Z",
+        "pushed_at": "2026-12-22T23:07:04Z",
+        "updated_at": "2026-12-22T22:27:26Z",
         "starred_at": "2026-03-01T15:01:47Z"
       },
       "summary": {
@@ -48167,7 +48187,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-21T18:35:41Z",
+      "pushed_at": "2026-12-22T23:07:04Z",
       "updated_at": "2026-12-22"
     },
     "Alucard-Hellsings/Typography": {
@@ -48203,14 +48223,14 @@
         "repo_id": 1357699236,
         "owner": "ashemag",
         "description": "Open-source 3D anatomy explorer: 2,234 selectable BodyParts3D meshes, system layers, search, and exploded views.",
-        "stars": 4758,
+        "stars": 4761,
         "language": "TypeScript",
         "url": "https://github.com/ashemag/human-atlas",
         "homepage": "https://human-atlas-seven.vercel.app",
         "topics": [],
         "created_at": "2026-09-05T00:24:43Z",
         "pushed_at": "2026-09-06T23:35:06Z",
-        "updated_at": "2026-12-21T23:21:48Z",
+        "updated_at": "2026-12-22T20:54:05Z",
         "starred_at": "2026-09-08T23:29:48Z"
       },
       "summary": {
@@ -48284,7 +48304,7 @@
         "repo_id": 1383809012,
         "owner": "yetone",
         "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-        "stars": 51049,
+        "stars": 51328,
         "language": "Go",
         "url": "https://github.com/yetone/magpie",
         "homepage": "https://usemagpie.ai",
@@ -48306,8 +48326,8 @@
           "windows"
         ],
         "created_at": "2026-09-23T16:22:35Z",
-        "pushed_at": "2026-12-21T17:41:21Z",
-        "updated_at": "2026-12-22T00:46:25Z",
+        "pushed_at": "2026-12-22T22:53:56Z",
+        "updated_at": "2026-12-22T23:06:26Z",
         "starred_at": "2026-10-05T14:02:33Z"
       },
       "summary": {
@@ -48316,7 +48336,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-21T17:41:21Z",
+      "pushed_at": "2026-12-22T22:53:56Z",
       "updated_at": "2026-12-22"
     },
     "niubihu1/tvbox": {
@@ -48326,7 +48346,7 @@
         "repo_id": 589890317,
         "owner": "niubihu1",
         "description": "🐯 牛虎 ┃ TVBox 旗舰聚合接口 · 4K原画秒播 · 纯净零广告 · 2000+高清电视直播(含EPG台标) · 影音壳单仓与多仓精选 · 双核爬虫驱动 · 大数据共识优选 · 每日自动巡检保活与去死链",
-        "stars": 416,
+        "stars": 419,
         "language": "JavaScript",
         "url": "https://github.com/niubihu1/tvbox",
         "homepage": "https://gh-proxy.com/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json",
@@ -48343,8 +48363,8 @@
           "vod"
         ],
         "created_at": "2023-01-17T07:20:58Z",
-        "pushed_at": "2026-12-21T18:03:33Z",
-        "updated_at": "2026-12-21T14:44:00Z",
+        "pushed_at": "2026-12-22T16:04:12Z",
+        "updated_at": "2026-12-22T06:16:06Z",
         "starred_at": "2023-12-11T02:06:11Z"
       },
       "summary": {
@@ -48353,7 +48373,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-21T18:03:33Z",
+      "pushed_at": "2026-12-22T16:04:12Z",
       "updated_at": "2026-12-22"
     },
     "laoma528/awesome-zhuiju-free": {
@@ -48363,7 +48383,7 @@
         "repo_id": 1260652867,
         "owner": "laoma528",
         "description": "免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关开源项目。开源，社区共同维护。",
-        "stars": 19023,
+        "stars": 19083,
         "language": "JavaScript",
         "url": "https://github.com/laoma528/awesome-zhuiju-free",
         "homepage": "https://zhuiju.me",
@@ -48386,8 +48406,8 @@
           "tvbox-config"
         ],
         "created_at": "2026-06-05T18:14:45Z",
-        "pushed_at": "2026-12-21T01:16:34Z",
-        "updated_at": "2026-12-22T00:15:12Z",
+        "pushed_at": "2026-12-22T01:13:03Z",
+        "updated_at": "2026-12-22T19:41:03Z",
         "starred_at": "2026-08-03T12:27:33Z"
       },
       "summary": {
@@ -48396,7 +48416,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-21T01:16:34Z",
+      "pushed_at": "2026-12-22T01:13:03Z",
       "updated_at": "2026-12-22"
     },
     "scholay/rimes": {
@@ -48430,7 +48450,7 @@
         "repo_id": 1406706284,
         "owner": "alchaincyf",
         "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
-        "stars": 8973,
+        "stars": 8996,
         "language": "JavaScript",
         "url": "https://github.com/alchaincyf/huashu-art-motion",
         "homepage": "https://www.huasheng.ai/skills/huashu-art-motion/",
@@ -48449,8 +48469,8 @@
           "video"
         ],
         "created_at": "2026-10-06T04:49:37Z",
-        "pushed_at": "2026-12-11T09:10:16Z",
-        "updated_at": "2026-12-21T19:35:22Z",
+        "pushed_at": "2026-12-22T09:36:14Z",
+        "updated_at": "2026-12-22T21:15:35Z",
         "starred_at": "2026-10-08T07:55:57Z"
       },
       "summary": {
@@ -48459,7 +48479,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-11T09:10:16Z",
+      "pushed_at": "2026-12-22T09:36:14Z",
       "updated_at": "2026-12-22"
     },
     "murray17/rovai-ai": {
@@ -48486,7 +48506,7 @@
           "rpg"
         ],
         "created_at": "2026-07-17T05:39:30Z",
-        "pushed_at": "2026-12-21T16:58:46Z",
+        "pushed_at": "2026-12-22T17:20:16Z",
         "updated_at": "2026-12-20T04:39:36Z",
         "starred_at": "2026-10-09T06:23:44Z"
       },
@@ -48496,7 +48516,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-21T16:58:46Z",
+      "pushed_at": "2026-12-22T17:20:16Z",
       "updated_at": "2026-12-22"
     },
     "akiralereal/iptv": {
@@ -48506,7 +48526,7 @@
         "repo_id": 1150366077,
         "owner": "akiralereal",
         "description": "开箱即有 800+ 可稳定流畅播放频道的自托管 IPTV 直播源管理与分发系统，聚合了央视频、咪咕、央视、卫视、凤凰卫视、亚太、国际、地方台、体育赛事、抖音、bilibli、斗鱼、百视通、NBA、足球、体育直播等，以及自定义抓取源和订阅，并提供 EPG 节目单与聚合功能；另外还自带 GUI 可视化管理后台，支持 Docker、Node.js 等平台运行，适合 NAS 与家庭服务器。",
-        "stars": 3508,
+        "stars": 3532,
         "language": "JavaScript",
         "url": "https://github.com/akiralereal/iptv",
         "homepage": "https://ifansclub.com/",
@@ -48519,7 +48539,7 @@
         ],
         "created_at": "2026-02-05T07:33:46Z",
         "pushed_at": "2026-12-21T13:09:36Z",
-        "updated_at": "2026-12-21T21:17:54Z",
+        "updated_at": "2026-12-22T20:37:49Z",
         "starred_at": "2026-10-08T23:42:30Z"
       },
       "summary": {
@@ -48564,7 +48584,7 @@
         "repo_id": 1385896447,
         "owner": "Ebony-Vinyl",
         "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
-        "stars": 100587,
+        "stars": 100917,
         "language": "JavaScript",
         "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
         "homepage": "",
@@ -48591,8 +48611,8 @@
           "windows-desktop"
         ],
         "created_at": "2026-09-24T16:17:19Z",
-        "pushed_at": "2026-12-21T18:11:20Z",
-        "updated_at": "2026-12-22T00:46:59Z",
+        "pushed_at": "2026-12-22T16:20:43Z",
+        "updated_at": "2026-12-22T23:17:25Z",
         "starred_at": "2026-10-12T16:03:17Z"
       },
       "summary": {
@@ -48601,7 +48621,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-21T18:11:20Z",
+      "pushed_at": "2026-12-22T16:20:43Z",
       "updated_at": "2026-12-22"
     },
     "sutao2/CueTuck": {
@@ -48673,7 +48693,7 @@
         "repo_id": 1408550900,
         "owner": "honwee",
         "description": "Mynah — self-hosted realtime digital human. One GPU, full admin console, Apache-2.0. 自己服务器上的实时数字人系统",
-        "stars": 354,
+        "stars": 355,
         "language": "Go",
         "url": "https://github.com/honwee/mynah",
         "homepage": "https://honwee.github.io/mynah/",
@@ -48691,7 +48711,7 @@
         ],
         "created_at": "2026-10-07T09:27:35Z",
         "pushed_at": "2026-12-19T20:32:29Z",
-        "updated_at": "2026-12-20T10:01:51Z",
+        "updated_at": "2026-12-22T16:11:12Z",
         "starred_at": "2026-10-14T03:18:17Z"
       },
       "summary": {
@@ -48710,14 +48730,14 @@
         "repo_id": 1379137016,
         "owner": "omnirush-ai",
         "description": "A desktop coding agent with free access to frontier models.",
-        "stars": 5178,
+        "stars": 5175,
         "language": "TypeScript",
         "url": "https://github.com/omnirush-ai/omnirush-gui",
         "homepage": "https://omnirush.ai",
         "topics": [],
         "created_at": "2026-09-21T05:26:26Z",
         "pushed_at": "2026-12-20T11:32:12Z",
-        "updated_at": "2026-12-21T14:18:59Z",
+        "updated_at": "2026-12-22T22:02:23Z",
         "starred_at": "2026-10-15T05:57:20Z"
       },
       "summary": {
@@ -48819,7 +48839,7 @@
           "openrouter"
         ],
         "created_at": "2026-07-19T21:56:29Z",
-        "pushed_at": "2026-12-22T00:17:20Z",
+        "pushed_at": "2026-12-22T18:47:13Z",
         "updated_at": "2026-12-21T23:21:28Z",
         "starred_at": "2026-10-17T04:44:44Z"
       },
@@ -48829,7 +48849,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-22T00:17:20Z",
+      "pushed_at": "2026-12-22T18:47:13Z",
       "updated_at": "2026-12-22"
     },
     "javranking/javranking-extension": {
@@ -48839,7 +48859,7 @@
         "repo_id": 1359600707,
         "owner": "javranking",
         "description": "Show all JAV cover and ranking in one click.",
-        "stars": 1278,
+        "stars": 1280,
         "language": "TypeScript",
         "url": "https://github.com/javranking/javranking-extension",
         "homepage": "https://javranking.cc/zh-hans/extension/",
@@ -48851,7 +48871,7 @@
         ],
         "created_at": "2026-09-07T00:19:59Z",
         "pushed_at": "2026-10-27T23:04:58Z",
-        "updated_at": "2026-12-21T13:08:08Z",
+        "updated_at": "2026-12-22T01:40:41Z",
         "starred_at": "2026-09-14T03:48:31Z"
       },
       "summary": {
@@ -48870,7 +48890,7 @@
         "repo_id": 1424207105,
         "owner": "HeyChengC",
         "description": "华尔街式财经/科技解读短片 skill：设计思路、风格语言，以及找片、截图、配音、渲染和混音工具。",
-        "stars": 1597,
+        "stars": 1602,
         "language": "JavaScript",
         "url": "https://github.com/HeyChengC/wallstreet-explainer",
         "homepage": "",
@@ -48892,7 +48912,7 @@
         ],
         "created_at": "2026-10-18T09:33:56Z",
         "pushed_at": "2026-12-12T14:24:23Z",
-        "updated_at": "2026-12-21T17:45:48Z",
+        "updated_at": "2026-12-22T15:21:51Z",
         "starred_at": "2026-10-20T01:24:46Z"
       },
       "summary": {
@@ -48948,14 +48968,14 @@
         "repo_id": 1176073946,
         "owner": "black-ant",
         "description": "指纹浏览器",
-        "stars": 2378,
+        "stars": 2383,
         "language": "Go",
         "url": "https://github.com/black-ant/Ant-Browser",
         "homepage": "",
         "topics": [],
         "created_at": "2026-03-08T15:28:35Z",
         "pushed_at": "2026-12-19T02:26:49Z",
-        "updated_at": "2026-12-21T14:21:05Z",
+        "updated_at": "2026-12-22T16:47:43Z",
         "starred_at": "2026-10-22T23:58:10Z"
       },
       "summary": {
@@ -49009,14 +49029,14 @@
         "repo_id": 1422274723,
         "owner": "liangdabiao",
         "description": "MG动画视频skill, 抖音爆款Vibe知识大赏知识短片 ，  自动配音效，一键出片。图文讲解视频 skill  —— 把讲解稿变成「手绘会动的画面」讲解视频。  图形由代码逐笔绘出、文字逐字写出、讲到哪画到哪。五套风格可选，本地 Chrome 渲染， 零生图 API 成本 ，任何改动秒级重渲。",
-        "stars": 660,
+        "stars": 661,
         "language": "Python",
         "url": "https://github.com/liangdabiao/whiteboard-teacher-video",
         "homepage": "https://agents.liangdabiao.com/",
         "topics": [],
         "created_at": "2026-10-16T14:33:12Z",
         "pushed_at": "2026-11-08T06:26:05Z",
-        "updated_at": "2026-12-21T12:46:10Z",
+        "updated_at": "2026-12-22T03:24:58Z",
         "starred_at": "2026-10-28T06:58:56Z"
       },
       "summary": {
@@ -49035,7 +49055,7 @@
         "repo_id": 1179413000,
         "owner": "Narcooo",
         "description": "Story Creation AI Agent for novel, scripts, translation, interactive games, and IP content",
-        "stars": 11841,
+        "stars": 11855,
         "language": "TypeScript",
         "url": "https://github.com/Narcooo/inkos",
         "homepage": "",
@@ -49054,7 +49074,7 @@
         ],
         "created_at": "2026-03-12T02:12:54Z",
         "pushed_at": "2026-12-13T06:29:32Z",
-        "updated_at": "2026-12-21T18:02:51Z",
+        "updated_at": "2026-12-22T16:54:24Z",
         "starred_at": "2026-10-28T06:48:08Z"
       },
       "summary": {
@@ -49073,7 +49093,7 @@
         "repo_id": 1435757109,
         "owner": "joeseesun",
         "description": "原版乔木 UI 学习的 DeepSeek Harness 迁移版：13561 设计参考、106 交互标本、审美测验与 Markdown 学习笔记",
-        "stars": 142,
+        "stars": 143,
         "language": "TypeScript",
         "url": "https://github.com/joeseesun/qiaomu-ui-learn-dsh",
         "homepage": "",
@@ -49085,7 +49105,7 @@
         ],
         "created_at": "2026-10-27T13:18:35Z",
         "pushed_at": "2026-12-17T18:37:11Z",
-        "updated_at": "2026-12-18T09:19:30Z",
+        "updated_at": "2026-12-22T02:23:40Z",
         "starred_at": "2026-10-29T14:42:11Z"
       },
       "summary": {
@@ -49130,14 +49150,14 @@
         "repo_id": 878927137,
         "owner": "guoyue2010",
         "description": "lxmusic(洛雪音乐)全网最新最全音源",
-        "stars": 7747,
+        "stars": 7780,
         "language": "JavaScript",
         "url": "https://github.com/guoyue2010/lxmusic-",
         "homepage": "https://guoyue2010.com",
         "topics": [],
         "created_at": "2024-10-26T13:48:36Z",
         "pushed_at": "2026-12-20T13:05:00Z",
-        "updated_at": "2026-12-22T00:16:28Z",
+        "updated_at": "2026-12-22T23:09:46Z",
         "starred_at": "2026-10-29T09:41:06Z"
       },
       "summary": {
@@ -49187,7 +49207,7 @@
         "repo_id": 1192845474,
         "owner": "Mangi-11",
         "description": "System-level Android AI Agent with direct OS access. | Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终端与你的数据",
-        "stars": 3802,
+        "stars": 3826,
         "language": "Kotlin",
         "url": "https://github.com/Mangi-11/Eta",
         "homepage": "",
@@ -49203,8 +49223,8 @@
           "xiaomi"
         ],
         "created_at": "2026-03-26T16:07:24Z",
-        "pushed_at": "2026-12-21T13:00:54Z",
-        "updated_at": "2026-12-22T00:38:25Z",
+        "pushed_at": "2026-12-22T13:08:55Z",
+        "updated_at": "2026-12-22T19:24:02Z",
         "starred_at": "2026-10-31T08:10:37Z"
       },
       "summary": {
@@ -49213,7 +49233,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-21T13:00:54Z",
+      "pushed_at": "2026-12-22T13:08:55Z",
       "updated_at": "2026-12-22"
     },
     "Yricky/proxycrab": {
@@ -49223,7 +49243,7 @@
         "repo_id": 1378544161,
         "owner": "Yricky",
         "description": "让抓包工具读懂你的业务协议。自定义业务视图，追溯每一次流量修改，与同事和 AI 共享可验证的调试现场。",
-        "stars": 371,
+        "stars": 370,
         "language": "Rust",
         "url": "https://github.com/Yricky/proxycrab",
         "homepage": "",
@@ -49246,7 +49266,7 @@
         ],
         "created_at": "2026-09-20T16:27:08Z",
         "pushed_at": "2026-12-20T12:27:10Z",
-        "updated_at": "2026-12-20T16:28:18Z",
+        "updated_at": "2026-12-22T02:32:50Z",
         "starred_at": "2026-11-01T06:22:01Z"
       },
       "summary": {
@@ -49271,8 +49291,8 @@
         "homepage": "https://xsime.com",
         "topics": [],
         "created_at": "2026-08-08T01:53:32Z",
-        "pushed_at": "2026-12-21T22:45:34Z",
-        "updated_at": "2026-12-21T06:42:01Z",
+        "pushed_at": "2026-12-22T07:36:26Z",
+        "updated_at": "2026-12-22T05:43:48Z",
         "starred_at": "2026-10-07T03:00:21Z"
       },
       "summary": {
@@ -49281,7 +49301,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-21T22:45:34Z",
+      "pushed_at": "2026-12-22T07:36:26Z",
       "updated_at": "2026-12-22"
     },
     "hugoyee75-cmyk/dsh-token-metrics": {
@@ -49329,11 +49349,11 @@
         "name": "dsh-Go",
         "repo_id": 1432967563,
         "owner": "ccch1mneyyy",
-        "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-        "stars": 68859,
+        "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+        "stars": 70347,
         "language": "Dart",
         "url": "https://github.com/ccch1mneyyy/dsh-Go",
-        "homepage": "",
+        "homepage": "go.chimneys.ai",
         "topics": [
           "ai-agent",
           "android",
@@ -49348,8 +49368,8 @@
           "llm"
         ],
         "created_at": "2026-10-25T08:09:52Z",
-        "pushed_at": "2026-12-21T20:59:44Z",
-        "updated_at": "2026-12-22T00:46:52Z",
+        "pushed_at": "2026-12-22T17:28:34Z",
+        "updated_at": "2026-12-22T23:14:56Z",
         "starred_at": "2026-11-02T05:53:48Z"
       },
       "summary": {
@@ -49358,7 +49378,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-21T20:59:44Z",
+      "pushed_at": "2026-12-22T17:28:34Z",
       "updated_at": "2026-12-22"
     },
     "volcengine/OpenViking": {
@@ -49368,7 +49388,7 @@
         "repo_id": 1128123594,
         "owner": "volcengine",
         "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
-        "stars": 43938,
+        "stars": 43971,
         "language": "Python",
         "url": "https://github.com/volcengine/OpenViking",
         "homepage": "https://openviking.ai",
@@ -49387,8 +49407,8 @@
           "vector-database"
         ],
         "created_at": "2026-01-05T07:11:17Z",
-        "pushed_at": "2026-12-21T19:00:16Z",
-        "updated_at": "2026-12-22T00:47:05Z",
+        "pushed_at": "2026-12-22T17:50:16Z",
+        "updated_at": "2026-12-22T22:32:32Z",
         "starred_at": "2026-11-02T06:52:56Z"
       },
       "summary": {
@@ -49397,7 +49417,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-21T19:00:16Z",
+      "pushed_at": "2026-12-22T17:50:16Z",
       "updated_at": "2026-12-22"
     },
     "GUYI-AI/gugu": {
@@ -49407,7 +49427,7 @@
         "repo_id": 1428236928,
         "owner": "GUYI-AI",
         "description": "Gugu is the intelligent workspace for teams and digital employees. Run Claude Code and Codex on your own computer, and share tasks, files and results in a group.",
-        "stars": 522,
+        "stars": 523,
         "language": "TypeScript",
         "url": "https://github.com/GUYI-AI/gugu",
         "homepage": "https://gugu.nextmind.space",
@@ -49424,8 +49444,8 @@
           "supabase"
         ],
         "created_at": "2026-10-21T10:41:55Z",
-        "pushed_at": "2026-12-21T22:59:09Z",
-        "updated_at": "2026-12-21T21:59:41Z",
+        "pushed_at": "2026-12-22T22:28:09Z",
+        "updated_at": "2026-12-22T01:28:19Z",
         "starred_at": "2026-10-30T07:16:33Z"
       },
       "summary": {
@@ -49434,7 +49454,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-21T22:59:09Z",
+      "pushed_at": "2026-12-22T22:28:09Z",
       "updated_at": "2026-12-22"
     },
     "HunYiSage/dsh-purge": {
@@ -49595,7 +49615,7 @@
         "homepage": "",
         "topics": [],
         "created_at": "2026-10-31T14:42:34Z",
-        "pushed_at": "2026-12-21T23:33:11Z",
+        "pushed_at": "2026-12-22T14:28:31Z",
         "updated_at": "2026-12-17T08:25:19Z",
         "starred_at": "2026-11-04T23:09:00Z"
       },
@@ -49605,7 +49625,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-21T23:33:11Z",
+      "pushed_at": "2026-12-22T14:28:31Z",
       "updated_at": "2026-12-22"
     },
     "Minireel/HGhub": {
@@ -49615,7 +49635,7 @@
         "repo_id": 1444372497,
         "owner": "Minireel",
         "description": "Plug-in media player",
-        "stars": 15181,
+        "stars": 15221,
         "language": "Rust",
         "url": "https://github.com/Minireel/HGhub",
         "homepage": "https://minireel.github.io/HGhub/",
@@ -49629,7 +49649,7 @@
         ],
         "created_at": "2026-11-03T14:04:27Z",
         "pushed_at": "2026-12-18T05:57:54Z",
-        "updated_at": "2026-12-22T00:08:21Z",
+        "updated_at": "2026-12-22T22:52:17Z",
         "starred_at": "2026-11-04T06:19:52Z"
       },
       "summary": {
@@ -49679,7 +49699,7 @@
         "repo_id": 1259273153,
         "owner": "ZxxXinI",
         "description": "面向 Android 9+ 电视盒子与 Android TV 的影视播放应用，支持电视直播、电影点播、平台直播及遥控器操作。内置多条播放源",
-        "stars": 339,
+        "stars": 340,
         "language": "Kotlin",
         "url": "https://github.com/ZxxXinI/tvbox",
         "homepage": "",
@@ -49696,8 +49716,8 @@
           "video-player"
         ],
         "created_at": "2026-06-04T10:50:08Z",
-        "pushed_at": "2026-12-16T08:15:49Z",
-        "updated_at": "2026-12-21T13:42:17Z",
+        "pushed_at": "2026-12-22T12:22:43Z",
+        "updated_at": "2026-12-22T06:08:53Z",
         "starred_at": "2026-11-06T00:35:34Z"
       },
       "summary": {
@@ -49706,7 +49726,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-16T08:15:49Z",
+      "pushed_at": "2026-12-22T12:22:43Z",
       "updated_at": "2026-12-22"
     },
     "Surge-Dan/healthy-fitness-coach": {
@@ -49756,7 +49776,7 @@
         ],
         "created_at": "2026-04-05T18:26:45Z",
         "pushed_at": "2026-06-13T14:42:47Z",
-        "updated_at": "2026-12-18T08:03:07Z",
+        "updated_at": "2026-12-22T14:25:13Z",
         "starred_at": "2026-04-07T07:06:33Z"
       },
       "summary": {
@@ -49775,14 +49795,14 @@
         "repo_id": 1139906417,
         "owner": "YangYuHou",
         "description": "一个\"制造技能的技能\"。这个工具自动化了将任意 GitHub 仓库转换为标准化技能的全过程，是扩展 AI Agent 能力的核心工具。",
-        "stars": 1088,
+        "stars": 1090,
         "language": "Python",
         "url": "https://github.com/YangYuHou/github-skill-forge",
         "homepage": "",
         "topics": [],
         "created_at": "2026-01-22T15:17:36Z",
         "pushed_at": "2026-01-22T18:02:18Z",
-        "updated_at": "2026-12-21T00:59:16Z",
+        "updated_at": "2026-12-22T22:49:18Z",
         "starred_at": "2026-01-23T03:02:07Z"
       },
       "summary": {
@@ -49889,7 +49909,7 @@
         "repo_id": 1424183124,
         "owner": "xiaoyang111222",
         "description": "中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。",
-        "stars": 11406,
+        "stars": 11445,
         "language": "Python",
         "url": "https://github.com/xiaoyang111222/cn-math-taxonomy",
         "homepage": "https://math.pansgo.com/",
@@ -49916,8 +49936,8 @@
           "question-bank"
         ],
         "created_at": "2026-10-18T09:04:43Z",
-        "pushed_at": "2026-12-21T12:21:55Z",
-        "updated_at": "2026-12-21T23:49:03Z",
+        "pushed_at": "2026-12-22T11:57:39Z",
+        "updated_at": "2026-12-22T18:38:00Z",
         "starred_at": "2026-11-10T06:41:14Z"
       },
       "summary": {
@@ -49926,7 +49946,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-21T12:21:55Z",
+      "pushed_at": "2026-12-22T11:57:39Z",
       "updated_at": "2026-12-22"
     },
     "mmparko/dsh-purge": {
@@ -49936,7 +49956,7 @@
         "repo_id": 1416497190,
         "owner": "mmparko",
         "description": "DeepSeek Harness 破甲 (mirror of YuJunZhiXue/dsh-purge) — 上游即将删库，此为本仓库全量镜像：含全部分支/73 个 tag/完整提交历史。原作者署名与二开要求见 README 署名章节。",
-        "stars": 7365,
+        "stars": 7405,
         "language": "JavaScript",
         "url": "https://github.com/mmparko/dsh-purge",
         "homepage": "https://github.com/YuJunZhiXue/dsh-purge",
@@ -49953,7 +49973,7 @@
         ],
         "created_at": "2026-10-13T05:14:47Z",
         "pushed_at": "2026-10-13T05:50:46Z",
-        "updated_at": "2026-12-22T00:35:58Z",
+        "updated_at": "2026-12-22T22:28:00Z",
         "starred_at": "2026-11-13T15:11:32Z"
       },
       "summary": {
@@ -49979,7 +49999,7 @@
         "topics": [],
         "created_at": "2026-11-07T02:51:20Z",
         "pushed_at": "2026-11-13T06:23:29Z",
-        "updated_at": "2026-12-21T03:09:58Z",
+        "updated_at": "2026-12-22T08:09:28Z",
         "starred_at": "2026-11-13T15:14:54Z"
       },
       "summary": {
@@ -49998,14 +50018,14 @@
         "repo_id": 1448068371,
         "owner": "JenkinWoo",
         "description": "",
-        "stars": 6784,
+        "stars": 6885,
         "language": "JavaScript",
         "url": "https://github.com/JenkinWoo/sheeridVerify",
         "homepage": "",
         "topics": [],
         "created_at": "2026-11-06T09:28:09Z",
         "pushed_at": "2026-11-06T09:54:37Z",
-        "updated_at": "2026-12-22T00:34:27Z",
+        "updated_at": "2026-12-22T23:14:00Z",
         "starred_at": "2026-11-13T13:22:58Z"
       },
       "summary": {
@@ -50050,7 +50070,7 @@
         "repo_id": 1270503221,
         "owner": "SubBoost",
         "description": "Clash/Mihomo subscription conversion, enhancement, and management tool. Clash/Mihomo 订阅转换、增强和管理工具。通过 UI 可视化，一键实现链式代理、精确分流、防 DNS 泄露和多订阅聚合等高级功能。",
-        "stars": 1172,
+        "stars": 1175,
         "language": "TypeScript",
         "url": "https://github.com/SubBoost/subboost",
         "homepage": "https://subboost.org",
@@ -50065,7 +50085,7 @@
         ],
         "created_at": "2026-06-15T19:22:32Z",
         "pushed_at": "2026-12-17T00:42:18Z",
-        "updated_at": "2026-12-21T11:34:45Z",
+        "updated_at": "2026-12-22T17:56:57Z",
         "starred_at": "2026-11-14T01:17:45Z"
       },
       "summary": {
@@ -50110,14 +50130,14 @@
         "repo_id": 937281028,
         "owner": "knowledgefxg",
         "description": "精选优质英语学习资源合集，专注于听说读写等核心技能的提升。包含语法、词汇和媒体资源，助您更好地学习英语。",
-        "stars": 5351,
+        "stars": 5364,
         "language": "N/A",
         "url": "https://github.com/knowledgefxg/learning-english",
         "homepage": "https://en.knowledgefxg.com/",
         "topics": [],
         "created_at": "2025-02-22T19:02:40Z",
         "pushed_at": "2026-12-21T10:58:43Z",
-        "updated_at": "2026-12-21T20:38:46Z",
+        "updated_at": "2026-12-22T17:29:45Z",
         "starred_at": "2026-11-15T03:28:53Z"
       },
       "summary": {
@@ -50136,7 +50156,7 @@
         "repo_id": 1432883796,
         "owner": "ZiChuanLan",
         "description": "One persona, many coding agents. Replace or inject system prompts across codex, claude, opencode, grok, omp, hermes, pi, zcode - with a local web console.",
-        "stars": 2754,
+        "stars": 2779,
         "language": "JavaScript",
         "url": "https://github.com/ZiChuanLan/agent-purge",
         "homepage": "",
@@ -50155,7 +50175,7 @@
         ],
         "created_at": "2026-10-25T06:06:02Z",
         "pushed_at": "2026-12-21T05:40:28Z",
-        "updated_at": "2026-12-21T20:36:28Z",
+        "updated_at": "2026-12-22T19:07:44Z",
         "starred_at": "2026-11-15T08:08:23Z"
       },
       "summary": {
@@ -50174,7 +50194,7 @@
         "repo_id": 1456652206,
         "owner": "ysunyang4",
         "description": "A local runtime for AI agents — persistent execution with checkpoints and rollback for web AI, local LLMs, and MCP clients. Tasks, memory, and checkpoints are stored on your own machine.",
-        "stars": 562,
+        "stars": 564,
         "language": "TypeScript",
         "url": "https://github.com/ysunyang4/Nexus",
         "homepage": "https://blog.ycu.de5.net",
@@ -50191,7 +50211,7 @@
         ],
         "created_at": "2026-11-13T13:46:21Z",
         "pushed_at": "2026-12-19T06:25:52Z",
-        "updated_at": "2026-12-20T05:10:46Z",
+        "updated_at": "2026-12-22T09:54:05Z",
         "starred_at": "2026-11-16T00:52:51Z"
       },
       "summary": {
@@ -50210,14 +50230,14 @@
         "repo_id": 1459501309,
         "owner": "CoderL98",
         "description": "HGhub HPP 1.0 单文件插件与订阅源",
-        "stars": 1323,
+        "stars": 1331,
         "language": "JavaScript",
         "url": "https://github.com/CoderL98/hghub-plugins",
         "homepage": "",
         "topics": [],
         "created_at": "2026-11-16T03:33:57Z",
         "pushed_at": "2026-11-16T06:25:24Z",
-        "updated_at": "2026-12-21T19:52:35Z",
+        "updated_at": "2026-12-22T18:53:55Z",
         "starred_at": "2026-11-16T11:56:35Z"
       },
       "summary": {
@@ -50236,7 +50256,7 @@
         "repo_id": 1294301448,
         "owner": "CatVinci-Studio",
         "description": "The next-generation Integrated Writing Environment: documents, AI and plugins side by side. AI keeps your ink flowing; you hold the pen. Free and open source for macOS, Windows, Linux, Android and iOS.",
-        "stars": 936,
+        "stars": 942,
         "language": "TypeScript",
         "url": "https://github.com/CatVinci-Studio/Textus",
         "homepage": "https://textus.md",
@@ -50254,8 +50274,8 @@
           "writing-tool"
         ],
         "created_at": "2026-07-08T21:58:26Z",
-        "pushed_at": "2026-12-21T10:00:23Z",
-        "updated_at": "2026-12-21T20:25:08Z",
+        "pushed_at": "2026-12-22T20:32:50Z",
+        "updated_at": "2026-12-22T14:11:46Z",
         "starred_at": "2026-11-18T23:47:35Z"
       },
       "summary": {
@@ -50264,7 +50284,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-21T10:00:23Z",
+      "pushed_at": "2026-12-22T20:32:50Z",
       "updated_at": "2026-12-22"
     },
     "qybaihe/botark": {
@@ -50274,7 +50294,7 @@
         "repo_id": 1444179327,
         "owner": "qybaihe",
         "description": "All your personal AI agents (Grok Bot, ChatGPT Dot, Meta Muse, Hark & Hermes) in one native macOS & Windows workspace.",
-        "stars": 411,
+        "stars": 419,
         "language": "TypeScript",
         "url": "https://github.com/qybaihe/botark",
         "homepage": "https://botark.space",
@@ -50295,8 +50315,8 @@
           "windows"
         ],
         "created_at": "2026-11-03T11:13:05Z",
-        "pushed_at": "2026-12-22T00:33:38Z",
-        "updated_at": "2026-12-21T23:45:05Z",
+        "pushed_at": "2026-12-22T23:06:17Z",
+        "updated_at": "2026-12-22T23:09:41Z",
         "starred_at": "2026-11-19T08:51:12Z"
       },
       "summary": {
@@ -50305,7 +50325,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-22T00:33:38Z",
+      "pushed_at": "2026-12-22T23:06:17Z",
       "updated_at": "2026-12-22"
     },
     "Fei-Craft/DS-Bot": {
@@ -50315,7 +50335,7 @@
         "repo_id": 1409013846,
         "owner": "Fei-Craft",
         "description": "A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.",
-        "stars": 10856,
+        "stars": 10909,
         "language": "JavaScript",
         "url": "https://github.com/Fei-Craft/DS-Bot",
         "homepage": "https://dsbot.app",
@@ -50326,8 +50346,8 @@
           "multi-agent"
         ],
         "created_at": "2026-10-07T15:37:36Z",
-        "pushed_at": "2026-12-22T00:46:34Z",
-        "updated_at": "2026-12-21T22:46:33Z",
+        "pushed_at": "2026-12-22T23:02:57Z",
+        "updated_at": "2026-12-22T23:16:33Z",
         "starred_at": "2026-11-05T02:41:10Z"
       },
       "summary": {
@@ -50336,7 +50356,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-22T00:46:34Z",
+      "pushed_at": "2026-12-22T23:02:57Z",
       "updated_at": "2026-12-22"
     },
     "hongfaqiu/rokbot": {
@@ -50366,8 +50386,8 @@
           "windows"
         ],
         "created_at": "2026-11-19T17:44:14Z",
-        "pushed_at": "2026-12-21T14:50:32Z",
-        "updated_at": "2026-12-21T06:24:49Z",
+        "pushed_at": "2026-12-22T21:20:57Z",
+        "updated_at": "2026-12-22T05:36:27Z",
         "starred_at": "2026-11-28T13:23:46Z"
       },
       "summary": {
@@ -50376,7 +50396,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-21T14:50:32Z",
+      "pushed_at": "2026-12-22T21:20:57Z",
       "updated_at": "2026-12-22"
     },
     "StackTao/DropDrawer": {
@@ -50454,7 +50474,7 @@
         "homepage": "https://subboost-worker-lite-preview.vercel.app",
         "topics": [],
         "created_at": "2026-10-11T07:44:51Z",
-        "pushed_at": "2026-12-20T10:20:18Z",
+        "pushed_at": "2026-12-22T09:30:55Z",
         "updated_at": "2026-12-20T07:44:10Z",
         "starred_at": "2026-12-01T07:12:29Z"
       },
@@ -50464,7 +50484,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-20T10:20:18Z",
+      "pushed_at": "2026-12-22T09:30:55Z",
       "updated_at": "2026-12-22"
     },
     "Xanerix/guoapp": {
@@ -50474,14 +50494,14 @@
         "repo_id": 1401569410,
         "owner": "Xanerix",
         "description": "Flutter 多端独立影视应用",
-        "stars": 5023,
+        "stars": 5045,
         "language": "Dart",
         "url": "https://github.com/Xanerix/guoapp",
         "homepage": "",
         "topics": [],
         "created_at": "2026-10-02T11:23:34Z",
         "pushed_at": "2026-12-17T20:10:25Z",
-        "updated_at": "2026-12-21T23:57:28Z",
+        "updated_at": "2026-12-22T19:14:13Z",
         "starred_at": "2026-12-01T12:04:08Z"
       },
       "summary": {
@@ -50500,7 +50520,7 @@
         "repo_id": 1464625623,
         "owner": "7788dev",
         "description": "【PandaTv】 面向 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad 的开源免费看剧影视客户端，支持全端多彩实时弹幕与电视自定义 TVBox 路线",
-        "stars": 1608,
+        "stars": 1681,
         "language": "TypeScript",
         "url": "https://github.com/7788dev/PandaTv",
         "homepage": "",
@@ -50528,7 +50548,7 @@
         ],
         "created_at": "2026-11-19T20:22:57Z",
         "pushed_at": "2026-12-21T10:37:07Z",
-        "updated_at": "2026-12-22T00:08:12Z",
+        "updated_at": "2026-12-22T20:15:35Z",
         "starred_at": "2026-12-07T05:02:28Z"
       },
       "summary": {
@@ -50599,7 +50619,7 @@
         "repo_id": 1234870142,
         "owner": "AaronL725",
         "description": "Grok 账号注册流程自动化与管理工具，支持 WebUI/GUI/CLI、多邮箱服务、多线程并发、账号级多协议代理池、grok2api 入池、SSO 风控筛查与CPA OIDC 凭证导出。",
-        "stars": 2511,
+        "stars": 2512,
         "language": "Python",
         "url": "https://github.com/AaronL725/grok-register",
         "homepage": "",
@@ -50614,7 +50634,7 @@
         ],
         "created_at": "2026-05-10T18:43:16Z",
         "pushed_at": "2026-12-10T18:03:35Z",
-        "updated_at": "2026-12-21T17:29:53Z",
+        "updated_at": "2026-12-22T13:28:26Z",
         "starred_at": "2026-12-09T13:35:53Z"
       },
       "summary": {
@@ -50711,7 +50731,7 @@
         "repo_id": 1123731793,
         "owner": "kasteckis",
         "description": "Self Hosted Temporary Fast Email Box",
-        "stars": 405,
+        "stars": 406,
         "language": "PHP",
         "url": "https://github.com/kasteckis/TempFastMail",
         "homepage": "https://tempfastmail.com",
@@ -50722,7 +50742,7 @@
         ],
         "created_at": "2025-12-27T13:57:15Z",
         "pushed_at": "2026-11-14T11:15:41Z",
-        "updated_at": "2026-12-12T17:50:22Z",
+        "updated_at": "2026-12-22T06:51:18Z",
         "starred_at": "2026-12-12T14:51:48Z"
       },
       "summary": {
@@ -50777,7 +50797,7 @@
         "repo_id": 1218018309,
         "owner": "yuqie6",
         "description": "gpt-image-2 画图工作台 / Self-hosted workbench for AI copy, posters, image sessions, and visual product workflows",
-        "stars": 314,
+        "stars": 315,
         "language": "Python",
         "url": "https://github.com/yuqie6/ProductFlow",
         "homepage": "https://draw.devbin.de",
@@ -50792,7 +50812,7 @@
         ],
         "created_at": "2026-04-22T13:01:26Z",
         "pushed_at": "2026-10-09T10:11:09Z",
-        "updated_at": "2026-12-19T08:13:09Z",
+        "updated_at": "2026-12-22T02:07:41Z",
         "starred_at": "2026-12-13T01:16:39Z"
       },
       "summary": {
@@ -50851,14 +50871,14 @@
         "repo_id": 1293485856,
         "owner": "xiaozhou26",
         "description": "",
-        "stars": 771,
+        "stars": 773,
         "language": "Go",
         "url": "https://github.com/xiaozhou26/icloud-hme",
         "homepage": "",
         "topics": [],
         "created_at": "2026-07-08T11:04:56Z",
         "pushed_at": "2026-09-03T05:09:22Z",
-        "updated_at": "2026-12-21T01:48:39Z",
+        "updated_at": "2026-12-22T16:49:32Z",
         "starred_at": "2026-12-14T00:00:52Z"
       },
       "summary": {
@@ -50877,7 +50897,7 @@
         "repo_id": 1418165328,
         "owner": "GuqierMcl",
         "description": "The local-first, AI-native email client—lightweight, fast, and built to unite all your inboxes effortlessly.",
-        "stars": 653,
+        "stars": 740,
         "language": "Rust",
         "url": "https://github.com/GuqierMcl/MailX",
         "homepage": "https://mailxapp.com",
@@ -50896,8 +50916,8 @@
           "tauri"
         ],
         "created_at": "2026-10-14T00:22:07Z",
-        "pushed_at": "2026-12-21T18:15:23Z",
-        "updated_at": "2026-12-21T17:34:27Z",
+        "pushed_at": "2026-12-22T16:54:41Z",
+        "updated_at": "2026-12-22T22:42:16Z",
         "starred_at": "2026-12-14T11:36:24Z"
       },
       "summary": {
@@ -50906,7 +50926,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-21T18:15:23Z",
+      "pushed_at": "2026-12-22T16:54:41Z",
       "updated_at": "2026-12-22"
     },
     "kingcharleslzy-ai/dsh-purge": {
@@ -50916,7 +50936,7 @@
         "repo_id": 1421822085,
         "owner": "kingcharleslzy-ai",
         "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
-        "stars": 20849,
+        "stars": 21094,
         "language": "JavaScript",
         "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
         "homepage": "https://github.com/kingcharleslzy-ai/dsh-purge/releases",
@@ -50934,8 +50954,8 @@
           "rollback"
         ],
         "created_at": "2026-10-16T07:44:27Z",
-        "pushed_at": "2026-12-21T16:19:28Z",
-        "updated_at": "2026-12-22T00:36:58Z",
+        "pushed_at": "2026-12-22T18:58:06Z",
+        "updated_at": "2026-12-22T22:36:56Z",
         "starred_at": "2026-12-17T07:47:49Z"
       },
       "summary": {
@@ -50944,7 +50964,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-21T16:19:28Z",
+      "pushed_at": "2026-12-22T18:58:06Z",
       "updated_at": "2026-12-22"
     },
     "czg86389-hub/muse2api": {
@@ -50954,14 +50974,14 @@
         "repo_id": 1387649779,
         "owner": "czg86389-hub",
         "description": "把 Muse(muse.ai) 逆向封装为 OpenAI 兼容接口，支持对话、文生图、文生视频/图生视频、多账号池轮转与 48h 自动续期。OpenAI-compatible API for Muse.ai with Chat, Image & Video generation.",
-        "stars": 2538,
+        "stars": 2581,
         "language": "Python",
         "url": "https://github.com/czg86389-hub/muse2api",
         "homepage": "",
         "topics": [],
         "created_at": "2026-09-25T14:22:55Z",
-        "pushed_at": "2026-12-17T07:46:51Z",
-        "updated_at": "2026-12-21T23:56:12Z",
+        "pushed_at": "2026-12-22T09:43:35Z",
+        "updated_at": "2026-12-22T16:58:27Z",
         "starred_at": "2026-12-18T03:23:27Z"
       },
       "summary": {
@@ -50970,7 +50990,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-17T07:46:51Z",
+      "pushed_at": "2026-12-22T09:43:35Z",
       "updated_at": "2026-12-22"
     },
     "shuaking/chatgpt2api": {
@@ -51012,7 +51032,7 @@
         "homepage": "",
         "topics": [],
         "created_at": "2026-12-14T15:48:32Z",
-        "pushed_at": "2026-12-18T06:26:05Z",
+        "pushed_at": "2026-12-22T13:38:35Z",
         "updated_at": "2026-12-21T10:57:14Z",
         "starred_at": "2026-12-20T02:38:48Z"
       },
@@ -51022,7 +51042,7 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-18T06:26:05Z",
+      "pushed_at": "2026-12-22T13:38:35Z",
       "updated_at": "2026-12-22"
     },
     "FxRayHughes/iching-rs": {
@@ -51058,7 +51078,7 @@
         "repo_id": 1074177872,
         "owner": "frankt-dev",
         "description": "AI 写作伙伴，点亮你的创作灵感",
-        "stars": 1636,
+        "stars": 1635,
         "language": "Python",
         "url": "https://github.com/frankt-dev/arboris-novel",
         "homepage": "https://arboris.aozhiai.com",
@@ -51068,7 +51088,7 @@
         ],
         "created_at": "2025-10-11T09:39:24Z",
         "pushed_at": "2026-02-25T01:17:49Z",
-        "updated_at": "2026-12-20T12:38:13Z",
+        "updated_at": "2026-12-22T07:31:22Z",
         "starred_at": "2025-10-21T05:08:03Z"
       },
       "summary": {
@@ -51078,6 +51098,32 @@
         "tags_en": []
       },
       "pushed_at": "2026-02-25T01:17:49Z",
+      "updated_at": "2026-12-22"
+    },
+    "xyzensun/vibespace": {
+      "metadata": {
+        "full_name": "xyzensun/vibespace",
+        "name": "vibespace",
+        "repo_id": 1185021979,
+        "owner": "xyzensun",
+        "description": "通过可视化向导生成容器化Vibe开发环境。",
+        "stars": 85,
+        "language": "JavaScript",
+        "url": "https://github.com/xyzensun/vibespace",
+        "homepage": "https://vibespace.xyzen.nyc.mn",
+        "topics": [],
+        "created_at": "2026-03-18T06:49:18Z",
+        "pushed_at": "2026-05-26T03:21:55Z",
+        "updated_at": "2026-12-12T04:47:48Z",
+        "starred_at": "2026-04-09T05:28:13Z"
+      },
+      "summary": {
+        "zh": "生成失败",
+        "en": "Generation failed",
+        "tags_zh": [],
+        "tags_en": []
+      },
+      "pushed_at": "2026-05-26T03:21:55Z",
       "updated_at": "2026-12-22"
     }
   }
